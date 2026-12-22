@@ -12,16 +12,37 @@ For architecture, persistence, calculation behavior, and responsive layout, see 
 
 ## Run the Windows applications
 
-The ready-built Windows x64 applications are in [release](./release/):
+Download the ready-built Windows x64 applications from [release v0.1.0](https://github.com/Sheinort/kt_dashboard_share/releases/tag/v0.1.0):
 
-- [Dashboard and calculator](./release/kill-team-match-history.exe)
-- [Standalone calculator](./release/kill-team-calculator.exe)
+- [Dashboard and calculator](https://github.com/Sheinort/kt_dashboard_share/releases/download/v0.1.0/kill-team-match-history.exe)
+- [Standalone calculator](https://github.com/Sheinort/kt_dashboard_share/releases/download/v0.1.0/kill-team-calculator.exe)
+- [Executable SHA-256 checksums](https://github.com/Sheinort/kt_dashboard_share/releases/download/v0.1.0/SHA256SUMS.txt)
 
 Run the appropriate executable directly. Microsoft Edge WebView2 Runtime is required; Node.js, Rust, and .NET are not needed to run these builds. These are application executables, not installers, and the frontend assets are embedded.
 
 Application data is stored in the normal Windows application-data directories, not beside the executables. Running on a computer with an existing installation uses that installation's data. To load the included 34-match dataset with empty Notes on a fresh profile, follow [data restoration](./docs/data-restoration.md); do not overwrite an existing database.
 
 Executables are ignored by Git. To distribute built applications through GitHub, attach them as release assets; pushing source commits alone does not upload them.
+
+## Verify source and downloads
+
+[CHECKSUMS.json](./CHECKSUMS.json) covers the Git-tracked source snapshot, excluding the checksum file itself. It does not list release executables, installed dependencies, or generated build output. The repository pins LF line endings, including on Windows, so the recorded source and dataset hashes remain stable across checkouts.
+
+From a fresh source checkout or extracted GitHub source archive, verify the listed files in PowerShell:
+
+```powershell
+$manifest = Get-Content -LiteralPath .\CHECKSUMS.json -Raw | ConvertFrom-Json
+foreach ($file in $manifest.files) {
+    $item = Get-Item -LiteralPath $file.path -ErrorAction Stop
+    $actual = (Get-FileHash -LiteralPath $file.path -Algorithm SHA256).Hash.ToLowerInvariant()
+    if ($item.Length -ne $file.bytes -or $actual -ne $file.sha256) {
+        throw "Source checksum mismatch: $($file.path)"
+    }
+}
+'Source checksums verified'
+```
+
+For an executable downloaded from the release, run `Get-FileHash -Algorithm SHA256` on that executable and compare its hash with the corresponding entry in the release's `SHA256SUMS.txt`. Those release-asset hashes are separate from the source snapshot. After intentional source edits, the source snapshot checksums need to be regenerated; they are not a signature or a substitute for trusting the source of a download.
 
 ## Windows development setup
 

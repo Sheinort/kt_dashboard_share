@@ -1,0 +1,18 @@
+# Keep source archives and Windows checkouts byte-consistent.
+* text=auto eol=lf
+
+# These files have byte-sensitive restore and applied-migration checksums.
+src-tauri/migrations/*.sql text eol=lf
+data/match-history/*.sql text eol=lf
+data/match-history/*.json text eol=lf
+
+# Never apply text conversion to build artifacts or binary assets.
+*.exe binary
+*.dll binary
+*.wasm binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.zip binary
+*.gz binary

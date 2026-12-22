@@ -12,6 +12,10 @@ It contains **34 matches**. Every match Notes field is empty; 11 non-empty Notes
 
 The export report records a successful SQLite integrity check, no foreign-key violations, unchanged non-note match fields, and verified migration checksums. These checks establish dataset consistency, not desktop runtime behavior or privacy/licensing status. Treat the retained fields as real match history.
 
+## Preserve exact export and migration bytes
+
+The export's size/hash checks and the applied-migration ledger depend on exact file bytes. The repository's `.gitattributes` keeps the exported SQL/JSON and SQL migrations at LF line endings even when Windows Git is configured for CRLF. Keep that policy in a checkout. Do not reformat, reserialize, or manually convert these files before verification, and do not edit an applied migration or replace expected hashes just to bypass a mismatch. GitHub source archives preserve the committed LF bytes.
+
 ## Verify or restore to a fresh external directory
 
 From the project root, check the export entirely in memory:
