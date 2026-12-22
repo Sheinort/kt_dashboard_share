@@ -1,0 +1,11 @@
+import {cpSync,mkdirSync,readFileSync,writeFileSync} from 'node:fs';
+const root='.tmp/engine-C01-allocation-baseline';
+mkdirSync(root,{recursive:true});
+for(const name of ['Cargo.toml','Cargo.lock','src']) cpSync(`crates/calculator-engine/${name}`,`${root}/${name}`,{recursive:true});
+let fight=readFileSync(`${root}/src/fight.rs`,'utf8');
+const start=fight.indexOf('struct Moves {'),end=fight.indexOf('#[derive(',start);
+if(start<0||end<start) throw new Error('Fixed move buffer not found');
+fight=fight.slice(0,start)+fight.slice(end);
+fight=fight.replace('-> Moves {','-> Vec<Move> {').replaceAll('Moves::default()','Vec::new()').replace('self.table.choices(kind, p)','self.table.get(kind, p).to_vec()');
+writeFileSync(`${root}/src/fight.rs`,fight);
+console.log('Prepared isolated allocation comparison: heap moves/options restored; all other behavior/fast paths identical.');

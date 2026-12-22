@@ -1,0 +1,7 @@
+[toolchain]
+# Supported stable channel, not a bit-for-bit compiler pin. The tested exact
+# version is recorded in docs/toolchain-versions.json and verification.
+channel = "stable"
+profile = "minimal"
+components = ["rustfmt"]
+targets = ["wasm32-unknown-unknown"]

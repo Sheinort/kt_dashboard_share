@@ -1,0 +1,90 @@
+# Selectable Kill Team match-history options.
+# Put one option per line in the relevant section. Blank lines and # comments are ignored.
+# This is additive: removing a line does not delete or deactivate saved database values.
+
+[teams]
+Angels of Death
+Battleclade
+Blades of Khaine
+Blooded
+Brood Brothers
+Celestian Insidiants
+Chaos Cult
+Corsair Voidscarred
+Death Korps
+Deathwatch
+Elucidian Starstriders
+Exaction Squad
+Exodite Dragon Masters
+Farstalker Kinband
+Fellgor Ravagers
+Gellerpox Infected
+Goremongers
+Hand of the Archon
+Hearthkyn Salvagers
+Hernkyn Yaegirs
+Hierotek Circle
+Hunter Clade
+Imperial Navy Breachers
+Inquisitorial Agents
+Kasrkin
+Kommandos
+Legionaries
+Mandrakes
+Nemesis Claw
+Novitiates
+Pathfinders
+Phobos Strike Team
+Plague Marines
+Ratlings
+Raveners
+Sanctifiers
+Scout Squad
+Spectre Squad
+Tempestus Aquilons
+Vespid Stingwings
+Void-Dancer Troupe
+Warpcoven
+Wolf Scouts
+Wrecka Krew
+Wyrmblade
+XV26 Stealth Battlesuits
+
+[tacops]
+Dominate
+Envoy
+Flank
+Martyrs
+Plant Banner
+Plant Devices
+Retrieval
+Rout
+Scout Enemy Movement
+Steal Intelligence
+Sweep & Clear
+Track Enemy Movement
+# Surveillance is retired and remains in the database for historical matches.
+
+[critops]
+Data
+Download
+Energy Cells
+Loot
+Orb
+Reboot
+Secure
+Stake Claim
+Transmission
+
+[maps]
+Volkus
+WTC
+WTC ITD
+ITD
+Tomb World
+Octarius
+
+[primary]
+Crit Op
+Kill Op
+Tac Op

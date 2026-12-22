@@ -1,0 +1,1246 @@
+{
+  "batchId": "workbook-v1",
+  "sourceLabel": "KillTeamS3 (1).xlsx",
+  "sha256": "cff5f56e0d30e767772f1cce560587a8c2923da3052b67af657eabff0272f313",
+  "record": {
+    "wins": 7,
+    "losses": 4,
+    "draws": 0
+  },
+  "lookups": [
+    {
+      "id": "team-angels-of-death",
+      "kind": "team",
+      "name": "Angels of Death",
+      "nameKey": "angels of death",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-blades-of-khaine",
+      "kind": "team",
+      "name": "Blades of Khaine",
+      "nameKey": "blades of khaine",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-blooded",
+      "kind": "team",
+      "name": "Blooded",
+      "nameKey": "blooded",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-brood-brothers",
+      "kind": "team",
+      "name": "Brood Brothers",
+      "nameKey": "brood brothers",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-celestian-insidiants",
+      "kind": "team",
+      "name": "Celestian Insidiants",
+      "nameKey": "celestian insidiants",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-chaos-cult",
+      "kind": "team",
+      "name": "Chaos Cult",
+      "nameKey": "chaos cult",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-corsair-voidscarred",
+      "kind": "team",
+      "name": "Corsair Voidscarred",
+      "nameKey": "corsair voidscarred",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-death-korps",
+      "kind": "team",
+      "name": "Death Korps",
+      "nameKey": "death korps",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-elucidian-starstriders",
+      "kind": "team",
+      "name": "Elucidian Starstriders",
+      "nameKey": "elucidian starstriders",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-exaction-squad",
+      "kind": "team",
+      "name": "Exaction Squad",
+      "nameKey": "exaction squad",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-exodite-dragon-masters",
+      "kind": "team",
+      "name": "Exodite Dragon Masters",
+      "nameKey": "exodite dragon masters",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-farstalker-kinband",
+      "kind": "team",
+      "name": "Farstalker Kinband",
+      "nameKey": "farstalker kinband",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-fellgor-ravagers",
+      "kind": "team",
+      "name": "Fellgor Ravagers",
+      "nameKey": "fellgor ravagers",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-gellerpox-infected",
+      "kind": "team",
+      "name": "Gellerpox Infected",
+      "nameKey": "gellerpox infected",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-goremongers",
+      "kind": "team",
+      "name": "Goremongers",
+      "nameKey": "goremongers",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-hand-of-the-archon",
+      "kind": "team",
+      "name": "Hand of the Archon",
+      "nameKey": "hand of the archon",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-hearthkyn-salvagers",
+      "kind": "team",
+      "name": "Hearthkyn Salvagers",
+      "nameKey": "hearthkyn salvagers",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-hernkyn-yaegirs",
+      "kind": "team",
+      "name": "Hernkyn Yaegirs",
+      "nameKey": "hernkyn yaegirs",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-hierotek-circle",
+      "kind": "team",
+      "name": "Hierotek Circle",
+      "nameKey": "hierotek circle",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-hunter-clade",
+      "kind": "team",
+      "name": "Hunter Clade",
+      "nameKey": "hunter clade",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-imperial-navy-breachers",
+      "kind": "team",
+      "name": "Imperial Navy Breachers",
+      "nameKey": "imperial navy breachers",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-inquisitorial-agents",
+      "kind": "team",
+      "name": "Inquisitorial Agents",
+      "nameKey": "inquisitorial agents",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-kasrkin",
+      "kind": "team",
+      "name": "Kasrkin",
+      "nameKey": "kasrkin",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-kommandos",
+      "kind": "team",
+      "name": "Kommandos",
+      "nameKey": "kommandos",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-legionaries",
+      "kind": "team",
+      "name": "Legionaries",
+      "nameKey": "legionaries",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-mandrakes",
+      "kind": "team",
+      "name": "Mandrakes",
+      "nameKey": "mandrakes",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-nemesis-claw",
+      "kind": "team",
+      "name": "Nemesis Claw",
+      "nameKey": "nemesis claw",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-novitiates",
+      "kind": "team",
+      "name": "Novitiates",
+      "nameKey": "novitiates",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-pathfinders",
+      "kind": "team",
+      "name": "Pathfinders",
+      "nameKey": "pathfinders",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-phobos-strike-team",
+      "kind": "team",
+      "name": "Phobos Strike Team",
+      "nameKey": "phobos strike team",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-plague-marines",
+      "kind": "team",
+      "name": "Plague Marines",
+      "nameKey": "plague marines",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-ratlings",
+      "kind": "team",
+      "name": "Ratlings",
+      "nameKey": "ratlings",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-raveners",
+      "kind": "team",
+      "name": "Raveners",
+      "nameKey": "raveners",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-sanctifiers",
+      "kind": "team",
+      "name": "Sanctifiers",
+      "nameKey": "sanctifiers",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-scout-squad",
+      "kind": "team",
+      "name": "Scout Squad",
+      "nameKey": "scout squad",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-spectre-squad",
+      "kind": "team",
+      "name": "Spectre Squad",
+      "nameKey": "spectre squad",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-tempestus-aquilons",
+      "kind": "team",
+      "name": "Tempestus Aquilons",
+      "nameKey": "tempestus aquilons",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-vespid-stingwings",
+      "kind": "team",
+      "name": "Vespid Stingwings",
+      "nameKey": "vespid stingwings",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-void-dancer-troupe",
+      "kind": "team",
+      "name": "Void-Dancer Troupe",
+      "nameKey": "void-dancer troupe",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-warpcoven",
+      "kind": "team",
+      "name": "Warpcoven",
+      "nameKey": "warpcoven",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-wolf-scouts",
+      "kind": "team",
+      "name": "Wolf Scouts",
+      "nameKey": "wolf scouts",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-wrecka-krew",
+      "kind": "team",
+      "name": "Wrecka Krew",
+      "nameKey": "wrecka krew",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-wyrmblade",
+      "kind": "team",
+      "name": "Wyrmblade",
+      "nameKey": "wyrmblade",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "team-xv26-stealth-battlesuits",
+      "kind": "team",
+      "name": "XV26 Stealth Battlesuits",
+      "nameKey": "xv26 stealth battlesuits",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "tacOp-dominate",
+      "kind": "tacOp",
+      "name": "Dominate",
+      "nameKey": "dominate",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "tacOp-envoy",
+      "kind": "tacOp",
+      "name": "Envoy",
+      "nameKey": "envoy",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "tacOp-flank",
+      "kind": "tacOp",
+      "name": "Flank",
+      "nameKey": "flank",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "tacOp-martyrs",
+      "kind": "tacOp",
+      "name": "Martyrs",
+      "nameKey": "martyrs",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "tacOp-plant-banner",
+      "kind": "tacOp",
+      "name": "Plant Banner",
+      "nameKey": "plant banner",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "tacOp-plant-devices",
+      "kind": "tacOp",
+      "name": "Plant Devices",
+      "nameKey": "plant devices",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "tacOp-retrieval",
+      "kind": "tacOp",
+      "name": "Retrieval",
+      "nameKey": "retrieval",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "tacOp-rout",
+      "kind": "tacOp",
+      "name": "Rout",
+      "nameKey": "rout",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "tacOp-scout-enemy-movement",
+      "kind": "tacOp",
+      "name": "Scout Enemy Movement",
+      "nameKey": "scout enemy movement",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "tacOp-steal-intelligence",
+      "kind": "tacOp",
+      "name": "Steal Intelligence",
+      "nameKey": "steal intelligence",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "tacOp-surveillance",
+      "kind": "tacOp",
+      "name": "Surveillance",
+      "nameKey": "surveillance",
+      "active": false,
+      "isOfficial": true
+    },
+    {
+      "id": "tacOp-sweep-clear",
+      "kind": "tacOp",
+      "name": "Sweep & Clear",
+      "nameKey": "sweep & clear",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "tacOp-track-enemy-movement",
+      "kind": "tacOp",
+      "name": "Track Enemy Movement",
+      "nameKey": "track enemy movement",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "critOp-data",
+      "kind": "critOp",
+      "name": "Data",
+      "nameKey": "data",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "critOp-download",
+      "kind": "critOp",
+      "name": "Download",
+      "nameKey": "download",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "critOp-energy-cells",
+      "kind": "critOp",
+      "name": "Energy Cells",
+      "nameKey": "energy cells",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "critOp-loot",
+      "kind": "critOp",
+      "name": "Loot",
+      "nameKey": "loot",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "critOp-orb",
+      "kind": "critOp",
+      "name": "Orb",
+      "nameKey": "orb",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "critOp-reboot",
+      "kind": "critOp",
+      "name": "Reboot",
+      "nameKey": "reboot",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "critOp-secure",
+      "kind": "critOp",
+      "name": "Secure",
+      "nameKey": "secure",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "critOp-stake-claim",
+      "kind": "critOp",
+      "name": "Stake Claim",
+      "nameKey": "stake claim",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "critOp-transmission",
+      "kind": "critOp",
+      "name": "Transmission",
+      "nameKey": "transmission",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "critOp",
+      "kind": "primary",
+      "name": "Crit Op",
+      "nameKey": "crit op",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "killOp",
+      "kind": "primary",
+      "name": "Kill Op",
+      "nameKey": "kill op",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "tacOp",
+      "kind": "primary",
+      "name": "Tac Op",
+      "nameKey": "tac op",
+      "active": true,
+      "isOfficial": true
+    },
+    {
+      "id": "map-volkus",
+      "kind": "map",
+      "name": "Volkus",
+      "nameKey": "volkus",
+      "active": true,
+      "isOfficial": false
+    },
+    {
+      "id": "map-wtc",
+      "kind": "map",
+      "name": "WTC",
+      "nameKey": "wtc",
+      "active": true,
+      "isOfficial": false
+    },
+    {
+      "id": "map-wtc-itd",
+      "kind": "map",
+      "name": "WTC ITD",
+      "nameKey": "wtc itd",
+      "active": true,
+      "isOfficial": false
+    },
+    {
+      "id": "map-itd",
+      "kind": "map",
+      "name": "ITD",
+      "nameKey": "itd",
+      "active": true,
+      "isOfficial": false
+    },
+    {
+      "id": "map-tomb-world",
+      "kind": "map",
+      "name": "Tomb World",
+      "nameKey": "tomb world",
+      "active": true,
+      "isOfficial": false
+    },
+    {
+      "id": "map-octarius",
+      "kind": "map",
+      "name": "Octarius",
+      "nameKey": "octarius",
+      "active": true,
+      "isOfficial": false
+    }
+  ],
+  "aliases": {
+    "XV26 Stealth BattleSuits": "XV26 Stealth Battlesuits",
+    "Incidiants": "Celestian Insidiants",
+    "Ravenerers": "Raveners",
+    "Hernkyn Yaegris": "Hernkyn Yaegirs",
+    "Spect Squad": "Spectre Squad",
+    "Exodites": "Exodite Dragon Masters",
+    "Volkuz": "Volkus",
+    "Transmition": "Transmission",
+    "Steal Inteligence": "Steal Intelligence",
+    "Retrival": "Retrieval",
+    "Scout Enemy Movements": "Scout Enemy Movement",
+    "Banner": "Plant Banner",
+    "Mortyras": "Martyrs",
+    "Sweep&Clear": "Sweep & Clear"
+  },
+  "matches": [
+    {
+      "id": "workbook-v1-row-2",
+      "sourceRow": 2,
+      "input": {
+        "critOpScore": 2,
+        "tacOpScore": 6,
+        "killOpScore": 2,
+        "opponentScore": 16,
+        "primaryCategory": "tacOp",
+        "matchDate": null,
+        "yourTeamId": "team-xv26-stealth-battlesuits",
+        "opponentTeamId": "team-elucidian-starstriders",
+        "opponentName": null,
+        "mapId": "map-tomb-world",
+        "critOpId": "critOp-data",
+        "tacOpId": "tacOp-steal-intelligence",
+        "notes": ""
+      },
+      "score": {
+        "primaryScore": 3,
+        "yourScore": 13,
+        "margin": -3,
+        "result": "LOSS"
+      },
+      "originalValues": {
+        "cells": {
+          "A2": "=IF(D2=\"\",\"\",IF(D2>E2, \"WIN\", IF(D2=E2, \"DRAW\", \"LOSS\")))",
+          "B2": "XV26 Stealth BattleSuits",
+          "C2": "Elucidian Starstriders",
+          "D2": "=IF(B2<>\"\",G2+I2+J2+L2, \"\")",
+          "E2": 16,
+          "F2": "Data",
+          "G2": 2,
+          "H2": "Steal Inteligence",
+          "I2": 6,
+          "J2": 2,
+          "K2": "Tac Op",
+          "L2": "=IF(B2<>\"\",ROUNDUP(CHOOSE(MATCH(K2,Sheet2!$A$2:$A$4,0),G2,I2,J2)/2,0), \"\")"
+        },
+        "values": [
+          "LOSS",
+          "XV26 Stealth BattleSuits",
+          "Elucidian Starstriders",
+          13,
+          16,
+          "Data",
+          2,
+          "Steal Inteligence",
+          6,
+          2,
+          "Tac Op",
+          3
+        ],
+        "suppliedMap": "Tomb World"
+      }
+    },
+    {
+      "id": "workbook-v1-row-3",
+      "sourceRow": 3,
+      "input": {
+        "critOpScore": 5,
+        "tacOpScore": 6,
+        "killOpScore": 5,
+        "opponentScore": 9,
+        "primaryCategory": "killOp",
+        "matchDate": null,
+        "yourTeamId": "team-xv26-stealth-battlesuits",
+        "opponentTeamId": "team-celestian-insidiants",
+        "opponentName": null,
+        "mapId": "map-tomb-world",
+        "critOpId": "critOp-reboot",
+        "tacOpId": "tacOp-steal-intelligence",
+        "notes": ""
+      },
+      "score": {
+        "primaryScore": 3,
+        "yourScore": 19,
+        "margin": 10,
+        "result": "WIN"
+      },
+      "originalValues": {
+        "cells": {
+          "A3": "=IF(D3=\"\",\"\",IF(D3>E3, \"WIN\", IF(D3=E3, \"DRAW\", \"LOSS\")))",
+          "B3": "XV26 Stealth BattleSuits",
+          "C3": "Incidiants",
+          "D3": "=IF(B3<>\"\",G3+I3+J3+L3, \"\")",
+          "E3": 9,
+          "F3": "Reboot",
+          "G3": 5,
+          "H3": "Steal Inteligence",
+          "I3": 6,
+          "J3": 5,
+          "K3": "Kill Op",
+          "L3": "=IF(B3<>\"\",ROUNDUP(CHOOSE(MATCH(K3,Sheet2!$A$2:$A$4,0),G3,I3,J3)/2,0), \"\")"
+        },
+        "values": [
+          "WIN",
+          "XV26 Stealth BattleSuits",
+          "Incidiants",
+          19,
+          9,
+          "Reboot",
+          5,
+          "Steal Inteligence",
+          6,
+          5,
+          "Kill Op",
+          3
+        ],
+        "suppliedMap": "Tomb World"
+      }
+    },
+    {
+      "id": "workbook-v1-row-4",
+      "sourceRow": 4,
+      "input": {
+        "critOpScore": 3,
+        "tacOpScore": 4,
+        "killOpScore": 3,
+        "opponentScore": 15,
+        "primaryCategory": "tacOp",
+        "matchDate": null,
+        "yourTeamId": "team-xv26-stealth-battlesuits",
+        "opponentTeamId": "team-ratlings",
+        "opponentName": null,
+        "mapId": "map-volkus",
+        "critOpId": "critOp-secure",
+        "tacOpId": "tacOp-steal-intelligence",
+        "notes": ""
+      },
+      "score": {
+        "primaryScore": 2,
+        "yourScore": 12,
+        "margin": -3,
+        "result": "LOSS"
+      },
+      "originalValues": {
+        "cells": {
+          "A4": "=IF(D4=\"\",\"\",IF(D4>E4, \"WIN\", IF(D4=E4, \"DRAW\", \"LOSS\")))",
+          "B4": "XV26 Stealth BattleSuits",
+          "C4": "Ratlings",
+          "D4": "=IF(B4<>\"\",G4+I4+J4+L4, \"\")",
+          "E4": 15,
+          "F4": "Secure",
+          "G4": 3,
+          "H4": "Steal Inteligence",
+          "I4": 4,
+          "J4": 3,
+          "K4": "Tac Op",
+          "L4": "=IF(B4<>\"\",ROUNDUP(CHOOSE(MATCH(K4,Sheet2!$A$2:$A$4,0),G4,I4,J4)/2,0), \"\")"
+        },
+        "values": [
+          "LOSS",
+          "XV26 Stealth BattleSuits",
+          "Ratlings",
+          12,
+          15,
+          "Secure",
+          3,
+          "Steal Inteligence",
+          4,
+          3,
+          "Tac Op",
+          2
+        ],
+        "suppliedMap": "Volkus"
+      }
+    },
+    {
+      "id": "workbook-v1-row-5",
+      "sourceRow": 5,
+      "input": {
+        "critOpScore": 4,
+        "tacOpScore": 6,
+        "killOpScore": 5,
+        "opponentScore": 15,
+        "primaryCategory": "tacOp",
+        "matchDate": null,
+        "yourTeamId": "team-sanctifiers",
+        "opponentTeamId": "team-pathfinders",
+        "opponentName": null,
+        "mapId": "map-tomb-world",
+        "critOpId": "critOp-download",
+        "tacOpId": "tacOp-plant-banner",
+        "notes": ""
+      },
+      "score": {
+        "primaryScore": 3,
+        "yourScore": 18,
+        "margin": 3,
+        "result": "WIN"
+      },
+      "originalValues": {
+        "cells": {
+          "A5": "=IF(D5=\"\",\"\",IF(D5>E5, \"WIN\", IF(D5=E5, \"DRAW\", \"LOSS\")))",
+          "B5": "Sanctifiers",
+          "C5": "Pathfinders",
+          "D5": "=IF(B5<>\"\",G5+I5+J5+L5, \"\")",
+          "E5": 15,
+          "F5": "Download",
+          "G5": 4,
+          "H5": "Banner",
+          "I5": 6,
+          "J5": 5,
+          "K5": "Tac Op",
+          "L5": "=IF(B5<>\"\",ROUNDUP(CHOOSE(MATCH(K5,Sheet2!$A$2:$A$4,0),G5,I5,J5)/2,0), \"\")"
+        },
+        "values": [
+          "WIN",
+          "Sanctifiers",
+          "Pathfinders",
+          18,
+          15,
+          "Download",
+          4,
+          "Banner",
+          6,
+          5,
+          "Tac Op",
+          3
+        ],
+        "suppliedMap": "Tomb World"
+      }
+    },
+    {
+      "id": "workbook-v1-row-6",
+      "sourceRow": 6,
+      "input": {
+        "critOpScore": 6,
+        "tacOpScore": 6,
+        "killOpScore": 4,
+        "opponentScore": 9,
+        "primaryCategory": "tacOp",
+        "matchDate": null,
+        "yourTeamId": "team-sanctifiers",
+        "opponentTeamId": "team-mandrakes",
+        "opponentName": null,
+        "mapId": "map-wtc",
+        "critOpId": "critOp-reboot",
+        "tacOpId": "tacOp-martyrs",
+        "notes": ""
+      },
+      "score": {
+        "primaryScore": 3,
+        "yourScore": 19,
+        "margin": 10,
+        "result": "WIN"
+      },
+      "originalValues": {
+        "cells": {
+          "A6": "=IF(D6=\"\",\"\",IF(D6>E6, \"WIN\", IF(D6=E6, \"DRAW\", \"LOSS\")))",
+          "B6": "Sanctifiers",
+          "C6": "Mandrakes",
+          "D6": "=IF(B6<>\"\",G6+I6+J6+L6, \"\")",
+          "E6": 9,
+          "F6": "Reboot",
+          "G6": 6,
+          "H6": "Mortyras",
+          "I6": 6,
+          "J6": 4,
+          "K6": "Tac Op",
+          "L6": "=IF(B6<>\"\",ROUNDUP(CHOOSE(MATCH(K6,Sheet2!$A$2:$A$4,0),G6,I6,J6)/2,0), \"\")"
+        },
+        "values": [
+          "WIN",
+          "Sanctifiers",
+          "Mandrakes",
+          19,
+          9,
+          "Reboot",
+          6,
+          "Mortyras",
+          6,
+          4,
+          "Tac Op",
+          3
+        ],
+        "suppliedMap": "WTC"
+      }
+    },
+    {
+      "id": "workbook-v1-row-7",
+      "sourceRow": 7,
+      "input": {
+        "critOpScore": 5,
+        "tacOpScore": 6,
+        "killOpScore": 4,
+        "opponentScore": 10,
+        "primaryCategory": "tacOp",
+        "matchDate": null,
+        "yourTeamId": "team-xv26-stealth-battlesuits",
+        "opponentTeamId": "team-scout-squad",
+        "opponentName": null,
+        "mapId": "map-wtc",
+        "critOpId": "critOp-secure",
+        "tacOpId": "tacOp-steal-intelligence",
+        "notes": ""
+      },
+      "score": {
+        "primaryScore": 3,
+        "yourScore": 18,
+        "margin": 8,
+        "result": "WIN"
+      },
+      "originalValues": {
+        "cells": {
+          "A7": "=IF(D7=\"\",\"\",IF(D7>E7, \"WIN\", IF(D7=E7, \"DRAW\", \"LOSS\")))",
+          "B7": "XV26 Stealth BattleSuits",
+          "C7": "Scout Squad",
+          "D7": "=IF(B7<>\"\",G7+I7+J7+L7, \"\")",
+          "E7": 10,
+          "F7": "Secure",
+          "G7": 5,
+          "H7": "Steal Inteligence",
+          "I7": 6,
+          "J7": 4,
+          "K7": "Tac Op",
+          "L7": "=IF(B7<>\"\",ROUNDUP(CHOOSE(MATCH(K7,Sheet2!$A$2:$A$4,0),G7,I7,J7)/2,0), \"\")"
+        },
+        "values": [
+          "WIN",
+          "XV26 Stealth BattleSuits",
+          "Scout Squad",
+          18,
+          10,
+          "Secure",
+          5,
+          "Steal Inteligence",
+          6,
+          4,
+          "Tac Op",
+          3
+        ],
+        "suppliedMap": "WTC"
+      }
+    },
+    {
+      "id": "workbook-v1-row-8",
+      "sourceRow": 8,
+      "input": {
+        "critOpScore": 2,
+        "tacOpScore": 1,
+        "killOpScore": 3,
+        "opponentScore": 20,
+        "primaryCategory": "killOp",
+        "matchDate": null,
+        "yourTeamId": "team-pathfinders",
+        "opponentTeamId": "team-mandrakes",
+        "opponentName": null,
+        "mapId": "map-volkus",
+        "critOpId": "critOp-transmission",
+        "tacOpId": "tacOp-steal-intelligence",
+        "notes": ""
+      },
+      "score": {
+        "primaryScore": 2,
+        "yourScore": 8,
+        "margin": -12,
+        "result": "LOSS"
+      },
+      "originalValues": {
+        "cells": {
+          "A8": "=IF(D8=\"\",\"\",IF(D8>E8, \"WIN\", IF(D8=E8, \"DRAW\", \"LOSS\")))",
+          "B8": "Pathfinders",
+          "C8": "Mandrakes",
+          "D8": "=IF(B8<>\"\",G8+I8+J8+L8, \"\")",
+          "E8": 20,
+          "F8": "Transmition",
+          "G8": 2,
+          "H8": "Steal Inteligence",
+          "I8": 1,
+          "J8": 3,
+          "K8": "Kill Op",
+          "L8": "=IF(B8<>\"\",ROUNDUP(CHOOSE(MATCH(K8,Sheet2!$A$2:$A$4,0),G8,I8,J8)/2,0), \"\")"
+        },
+        "values": [
+          "LOSS",
+          "Pathfinders",
+          "Mandrakes",
+          8,
+          20,
+          "Transmition",
+          2,
+          "Steal Inteligence",
+          1,
+          3,
+          "Kill Op",
+          2
+        ],
+        "suppliedMap": "Volkus"
+      }
+    },
+    {
+      "id": "workbook-v1-row-9",
+      "sourceRow": 9,
+      "input": {
+        "critOpScore": 2,
+        "tacOpScore": 5,
+        "killOpScore": 5,
+        "opponentScore": 9,
+        "primaryCategory": "killOp",
+        "matchDate": null,
+        "yourTeamId": "team-pathfinders",
+        "opponentTeamId": "team-celestian-insidiants",
+        "opponentName": null,
+        "mapId": "map-volkus",
+        "critOpId": "critOp-data",
+        "tacOpId": "tacOp-steal-intelligence",
+        "notes": ""
+      },
+      "score": {
+        "primaryScore": 3,
+        "yourScore": 15,
+        "margin": 6,
+        "result": "WIN"
+      },
+      "originalValues": {
+        "cells": {
+          "A9": "=IF(D9=\"\",\"\",IF(D9>E9, \"WIN\", IF(D9=E9, \"DRAW\", \"LOSS\")))",
+          "B9": "Pathfinders",
+          "C9": "Incidiants",
+          "D9": "=IF(B9<>\"\",G9+I9+J9+L9, \"\")",
+          "E9": 9,
+          "F9": "Data",
+          "G9": 2,
+          "H9": "Steal Inteligence",
+          "I9": 5,
+          "J9": 5,
+          "K9": "Kill Op",
+          "L9": "=IF(B9<>\"\",ROUNDUP(CHOOSE(MATCH(K9,Sheet2!$A$2:$A$4,0),G9,I9,J9)/2,0), \"\")"
+        },
+        "values": [
+          "WIN",
+          "Pathfinders",
+          "Incidiants",
+          15,
+          9,
+          "Data",
+          2,
+          "Steal Inteligence",
+          5,
+          5,
+          "Kill Op",
+          3
+        ],
+        "suppliedMap": "Volkus"
+      }
+    },
+    {
+      "id": "workbook-v1-row-10",
+      "sourceRow": 10,
+      "input": {
+        "critOpScore": 6,
+        "tacOpScore": 4,
+        "killOpScore": 2,
+        "opponentScore": 13,
+        "primaryCategory": "tacOp",
+        "matchDate": null,
+        "yourTeamId": "team-sanctifiers",
+        "opponentTeamId": "team-plague-marines",
+        "opponentName": null,
+        "mapId": "map-tomb-world",
+        "critOpId": "critOp-download",
+        "tacOpId": "tacOp-plant-banner",
+        "notes": ""
+      },
+      "score": {
+        "primaryScore": 2,
+        "yourScore": 14,
+        "margin": 1,
+        "result": "WIN"
+      },
+      "originalValues": {
+        "cells": {
+          "A10": "=IF(D10=\"\",\"\",IF(D10>E10, \"WIN\", IF(D10=E10, \"DRAW\", \"LOSS\")))",
+          "B10": "Sanctifiers",
+          "C10": "Plague Marines",
+          "D10": "=IF(B10<>\"\",G10+I10+J10+L10, \"\")",
+          "E10": 13,
+          "F10": "Download",
+          "G10": 6,
+          "H10": "Banner",
+          "I10": 4,
+          "J10": 2,
+          "K10": "Tac Op",
+          "L10": "=IF(B10<>\"\",ROUNDUP(CHOOSE(MATCH(K10,Sheet2!$A$2:$A$4,0),G10,I10,J10)/2,0), \"\")"
+        },
+        "values": [
+          "WIN",
+          "Sanctifiers",
+          "Plague Marines",
+          14,
+          13,
+          "Download",
+          6,
+          "Banner",
+          4,
+          2,
+          "Tac Op",
+          2
+        ],
+        "suppliedMap": "Tomb World"
+      }
+    },
+    {
+      "id": "workbook-v1-row-11",
+      "sourceRow": 11,
+      "input": {
+        "critOpScore": 4,
+        "tacOpScore": 6,
+        "killOpScore": 4,
+        "opponentScore": 9,
+        "primaryCategory": "tacOp",
+        "matchDate": null,
+        "yourTeamId": "team-sanctifiers",
+        "opponentTeamId": "team-exodite-dragon-masters",
+        "opponentName": null,
+        "mapId": "map-tomb-world",
+        "critOpId": "critOp-transmission",
+        "tacOpId": "tacOp-martyrs",
+        "notes": ""
+      },
+      "score": {
+        "primaryScore": 3,
+        "yourScore": 17,
+        "margin": 8,
+        "result": "WIN"
+      },
+      "originalValues": {
+        "cells": {
+          "A11": "=IF(D11=\"\",\"\",IF(D11>E11, \"WIN\", IF(D11=E11, \"DRAW\", \"LOSS\")))",
+          "B11": "Sanctifiers",
+          "C11": "Exodites",
+          "D11": "=IF(B11<>\"\",G11+I11+J11+L11, \"\")",
+          "E11": 9,
+          "F11": "Transmition",
+          "G11": 4,
+          "H11": "Mortyras",
+          "I11": 6,
+          "J11": 4,
+          "K11": "Tac Op",
+          "L11": "=IF(B11<>\"\",ROUNDUP(CHOOSE(MATCH(K11,Sheet2!$A$2:$A$4,0),G11,I11,J11)/2,0), \"\")"
+        },
+        "values": [
+          "WIN",
+          "Sanctifiers",
+          "Exodites",
+          17,
+          9,
+          "Transmition",
+          4,
+          "Mortyras",
+          6,
+          4,
+          "Tac Op",
+          3
+        ],
+        "suppliedMap": "Tomb World"
+      }
+    },
+    {
+      "id": "workbook-v1-row-12",
+      "sourceRow": 12,
+      "input": {
+        "critOpScore": 2,
+        "tacOpScore": 5,
+        "killOpScore": 3,
+        "opponentScore": 16,
+        "primaryCategory": "tacOp",
+        "matchDate": null,
+        "yourTeamId": "team-xv26-stealth-battlesuits",
+        "opponentTeamId": "team-wyrmblade",
+        "opponentName": null,
+        "mapId": "map-volkus",
+        "critOpId": "critOp-loot",
+        "tacOpId": "tacOp-steal-intelligence",
+        "notes": ""
+      },
+      "score": {
+        "primaryScore": 3,
+        "yourScore": 13,
+        "margin": -3,
+        "result": "LOSS"
+      },
+      "originalValues": {
+        "cells": {
+          "A12": "=IF(D12=\"\",\"\",IF(D12>E12, \"WIN\", IF(D12=E12, \"DRAW\", \"LOSS\")))",
+          "B12": "XV26 Stealth BattleSuits",
+          "C12": "Wyrmblade",
+          "D12": "=IF(B12<>\"\",G12+I12+J12+L12, \"\")",
+          "E12": 16,
+          "F12": "Loot",
+          "G12": 2,
+          "H12": "Steal Inteligence",
+          "I12": 5,
+          "J12": 3,
+          "K12": "Tac Op",
+          "L12": "=IF(B12<>\"\",ROUNDUP(CHOOSE(MATCH(K12,Sheet2!$A$2:$A$4,0),G12,I12,J12)/2,0), \"\")"
+        },
+        "values": [
+          "LOSS",
+          "XV26 Stealth BattleSuits",
+          "Wyrmblade",
+          13,
+          16,
+          "Loot",
+          2,
+          "Steal Inteligence",
+          5,
+          3,
+          "Tac Op",
+          3
+        ],
+        "suppliedMap": "Volkus"
+      }
+    }
+  ]
+}

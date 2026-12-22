@@ -1,0 +1,30 @@
+import { expect, it } from 'vitest';
+import { createDefaultCalculatorTab, createDefaultShootAttack, createDefaultFightSection } from '../src/domain/calculator/defaults';
+import { resetCalculatorSection } from '../src/domain/calculator/section-reset';
+it('resets one attack without changing sibling, shared target settings, enablement or tab name', () => {
+  const tab=createDefaultCalculatorTab('tab','Custom');
+  tab.shoot.targetHealth=12;
+  const first=tab.shoot.attacks[0]!;
+  first.attacker.attack=6;first.enabled=false;first.target.save=3;first.target.obscured=true;first.target.rules.push({id:'ignorePiercing'});
+  tab.shoot.attacks.push(createDefaultShootAttack('attack-2'));
+  const next=resetCalculatorSection(tab,'shoot',first.id);
+  expect(next.shoot.attacks[0]!.attacker.attack).toBe(4);
+  expect(next.shoot.attacks[0]!.enabled).toBe(false);
+  expect(next.shoot.attacks[0]!.target.obscured).toBe(false);
+  expect(next.shoot.attacks[0]!.target.rules.some(r=>r.id==='ignorePiercing')).toBe(false);
+  expect(next.shoot.attacks[0]!.target.save).toBe(3);
+  expect(next.shoot.targetHealth).toBe(12);
+  expect(next.shoot.attacks[1]).toBe(tab.shoot.attacks[1]);
+  expect(next.fight).toBe(tab.fight);expect(next.name).toBe('Custom');expect(first.attacker.attack).toBe(6);
+});
+it('resets only the selected fight profiles and retains sequence health, strategy and defensive rules', () => {
+  const tab=createDefaultCalculatorTab('tab');tab.fight.fighterHealth=12;tab.fight.fighterStrategy='killPriority';
+  const first=tab.fight.fights[0]!;first.fighter.attack=6;first.retaliator.hit=2;
+  first.fighter.rules=[{id:'reduceDamage',mode:'normal',parameters:{threshold:4,roll:3}},{id:'lethal',parameters:{threshold:5}}];
+  tab.fight.fights.push(createDefaultFightSection('fight-2'));
+  const next=resetCalculatorSection(tab,'fight',first.id);
+  expect(next.fight.fights[0]!.fighter.attack).toBe(4);expect(next.fight.fights[0]!.retaliator.hit).toBe(4);
+  expect(next.fight.fights[0]!.fighter.rules).toEqual([first.fighter.rules[0]]);
+  expect(next.fight.fights[1]).toBe(tab.fight.fights[1]);expect(next.shoot).toBe(tab.shoot);
+  expect(next.fight.fighterHealth).toBe(12);expect(next.fight.fighterStrategy).toBe('killPriority');
+});

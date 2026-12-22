@@ -1,0 +1,6 @@
+{
+  "analytics": {
+    "minimumSampleSize": 2,
+    "rankingPriorGames": 5
+  }
+}

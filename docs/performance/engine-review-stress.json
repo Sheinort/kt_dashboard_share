@@ -1,0 +1,139 @@
+{
+  "date": "2026-10-08",
+  "node": "v24.19.0",
+  "platform": "win32",
+  "architecture": "x64",
+  "sourceSha256": {
+    "reference-calculator/reference/CombatRules.cs": "f40ddebdb3d62ee06f2160badaed0343e48c1b2ea5cf6608b2961705098a42c6",
+    "reference-calculator/reference/DamageReduction.cs": "8dda155be069578f49813f7084cfff7829d2a733836cc96e15fff6cb6ef6b85d",
+    "reference-calculator/reference/FightReduction.cs": "cba8835138a41443ffb590cca17919ae3fe335f4f0f8179d3c2e3d452173c7a7",
+    "reference-calculator/reference/FightSequences.cs": "f2c45aba667713bf71099fea2ef276b20a29013f4d44f957ed98e3bb5ad1ec14",
+    "reference-calculator/reference/FightSolver.cs": "1b8c2cdcc7728681395774d52781ff903b9af727274929da6453b3279e4da397",
+    "reference-calculator/reference/Program.cs": "ac13b8f45d9ac41d4781240a27f317fcdb78b3e16a7d4322e0af6725d9f9df1b",
+    "reference-calculator/reference/ReducedShootSolver.cs": "eb6fffef0659d9ee8c18de60baf4163c3e447cf6d4bcf0f63d21304856effa47",
+    "reference-calculator/reference/ShootSolver.cs": "124fecf95be457d1fc29d3cd19d515445559464761eb3922e36b9558ff37c741",
+    "reference-calculator/AppBridge.cs": "dc6df7ed74835b4cf26b8e1f48dc1ecf815a31e925c1e43da2415a4398583d6a"
+  },
+  "methodology": "One production process attempt with 10s deadline, IPC/UI excluded",
+  "results": [
+    {
+      "name": "fight-3-protected-rolled-reduction-stress",
+      "request": {
+        "mode": "fight",
+        "sourceIndices": [
+          0,
+          1,
+          2
+        ],
+        "data": {
+          "Attacker": {
+            "attack": 6,
+            "hit": 4,
+            "dmgN": 3,
+            "dmgC": 4,
+            "rules": {},
+            "wounds": 25,
+            "protection": {
+              "halfFirstDamage": true,
+              "ignoreNormalDamage": true,
+              "ignoreAnyDamage": true
+            },
+            "reduction": {
+              "mode": "all",
+              "threshold": 3,
+              "roll": 4
+            }
+          },
+          "Defender": {
+            "attack": 6,
+            "hit": 4,
+            "dmgN": 3,
+            "dmgC": 4,
+            "rules": {},
+            "wounds": 25,
+            "protection": {
+              "halfFirstDamage": true,
+              "ignoreNormalDamage": true,
+              "ignoreAnyDamage": true
+            },
+            "reduction": {
+              "mode": "all",
+              "threshold": 3,
+              "roll": 4
+            }
+          },
+          "Fights": [
+            {
+              "Attacker": {
+                "attack": 6,
+                "hit": 4,
+                "dmgN": 3,
+                "dmgC": 4,
+                "rules": {}
+              },
+              "Defender": {
+                "attack": 6,
+                "hit": 4,
+                "dmgN": 3,
+                "dmgC": 4,
+                "rules": {}
+              },
+              "attackerStrategy": "Optimal",
+              "defenderStrategy": "Optimal",
+              "attackerActsFirst": true
+            },
+            {
+              "Attacker": {
+                "attack": 6,
+                "hit": 4,
+                "dmgN": 3,
+                "dmgC": 4,
+                "rules": {}
+              },
+              "Defender": {
+                "attack": 6,
+                "hit": 4,
+                "dmgN": 3,
+                "dmgC": 4,
+                "rules": {}
+              },
+              "attackerStrategy": "Optimal",
+              "defenderStrategy": "Optimal",
+              "attackerActsFirst": true
+            },
+            {
+              "Attacker": {
+                "attack": 6,
+                "hit": 4,
+                "dmgN": 3,
+                "dmgC": 4,
+                "rules": {}
+              },
+              "Defender": {
+                "attack": 6,
+                "hit": 4,
+                "dmgN": 3,
+                "dmgC": 4,
+                "rules": {}
+              },
+              "attackerStrategy": "Optimal",
+              "defenderStrategy": "Optimal",
+              "attackerActsFirst": true
+            }
+          ]
+        }
+      },
+      "solver": {},
+      "process": {
+        "failures": [
+          {
+            "totalMs": 10076.6623,
+            "timedOut": true,
+            "exitCode": null,
+            "error": "10-second deadline reached"
+          }
+        ]
+      }
+    }
+  ]
+}

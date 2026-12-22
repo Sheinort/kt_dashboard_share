@@ -1,0 +1,61 @@
+{
+  "scope": "Toolchain reference for local development and automated checks. Recorded versions describe an observed environment, not a guarantee of bit-for-bit reproducibility or native UI acceptance.",
+  "platform": "Windows x64, MSVC native target; browser preview does not provide desktop persistence",
+  "node": {
+    "tested": "24.19.0",
+    "minimum": "24.0.0",
+    "selectionFile": ".node-version",
+    "selection": "Use a Node version manager that reads .node-version, or manually install a compatible Node.js version. Engines validation alone does not switch Node."
+  },
+  "npm": {
+    "tested": "11.17.0",
+    "install": "npm ci uses package-lock.json; preserve the lockfile and do not guess dependency versions."
+  },
+  "rust": {
+    "tested": "1.98.1",
+    "target": "x86_64-pc-windows-msvc",
+    "selectionFile": "rust-toolchain.toml",
+    "channel": "stable",
+    "exactCompilerPinned": false,
+    "components": [
+      "rustfmt"
+    ],
+    "additionalTargets": [
+      "wasm32-unknown-unknown"
+    ],
+    "policy": "Stable can advance. Record rustc --version when diagnosing differences and rerun relevant checks after toolchain upgrades."
+  },
+  "calculatorVerification": {
+    "retainedCoverage": [
+      "Rust engine tests",
+      "native and WASM execution/integration checks",
+      "frozen fixtures",
+      "legacy TypeScript regression and saved-result compatibility"
+    ],
+    "knownGap": "There is no independent engine oracle. Native and WASM paths share the Rust engine and do not provide independent implementation comparison.",
+    "verificationBoundary": "Automated checks and builds do not establish full native UI, persistence-failure recovery, DPI, or multi-monitor behavior."
+  },
+  "dependencyAuditSnapshot": {
+    "status": "The current project snapshot reports 7 dependency advisories: 1 critical, 4 high, and 2 moderate.",
+    "exploitabilityEstablished": false,
+    "remediationAsserted": false,
+    "policy": "Review applicable advisories and retest after dependency or lockfile changes. The count alone does not establish exploitability."
+  },
+  "browserQA": {
+    "playwright": "1.66.1",
+    "dependency": "Pinned local devDependency in package-lock.json",
+    "installCommand": "npm run qa:install",
+    "defaultBrowser": "Chromium installed by the matching Playwright version",
+    "overrides": [
+      "PLAYWRIGHT_MODULE",
+      "CHROME_PATH"
+    ],
+    "notes": "Browser binaries are downloaded separately and are not included in the source project."
+  },
+  "nativePrerequisites": [
+    "Visual Studio C++ desktop build tools",
+    "Windows SDK",
+    "Microsoft Edge WebView2 Runtime"
+  ],
+  "dataAndLicensing": "The included match-history export has empty Notes but retains other match details and provenance. Review privacy and applicable third-party licenses before making copies public."
+}

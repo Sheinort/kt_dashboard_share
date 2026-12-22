@@ -1,0 +1,215 @@
+/* Fixed controls never participate in either application's layout. */
+.guided-help-toggle,
+.guided-help-navigation button {
+  min-height: 30px;
+  border: 1px solid var(--ui-control-border);
+  border-radius: 3px;
+  padding: 5px 9px;
+  background: var(--ui-control-fill);
+  color: var(--ui-text-label);
+  font-family: var(--ui-font-family);
+  font-size: var(--ui-font-value);
+  line-height: 1.35;
+}
+.guided-help-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  position: fixed;
+  z-index: 100;
+  right: var(--ui-floating-edge);
+  bottom: var(--ui-floating-edge);
+  box-sizing: border-box;
+  width: var(--ui-help-button-width);
+  height: var(--ui-floating-control-height);
+  min-height: var(--ui-floating-control-height);
+  border-radius: 0;
+  padding: 6px 11px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: normal;
+}
+@media (max-width: 1179px) {
+  body:has(.calculator-compact-toolbar) .guided-help-toggle { top: 12px; right: 18px; bottom: auto; }
+  body:has(.calculator-compact-toolbar) .calculator-toolbar-utilities .guided-help-toggle { position: static; flex: 0 0 auto; }
+  body:has(.calculator-compact-toolbar) .guided-help-load-error { top: 54px; right: 18px; bottom: auto; }
+}
+.guided-help-toggle--covered { visibility: hidden; }
+.guided-help-toggle:disabled { color: var(--ui-text-disabled); cursor: progress; }
+.guided-help-icon {
+  display: block;
+  flex: 0 0 15px;
+  width: 15px;
+  height: 15px;
+  background: currentColor;
+  -webkit-mask: url('../assets/icons/info.svg') center / contain no-repeat;
+  mask: url('../assets/icons/info.svg') center / contain no-repeat;
+}
+.guided-help-heading {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 12px 8px 0 12px;
+}
+.guided-help-heading h2 { flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; }
+.guided-help-close {
+  --help-close-fill: light-dark(color-mix(in srgb, var(--c92) 65%, var(--ui-control-fill)), var(--c92));
+  display: grid;
+  flex: 0 0 30px;
+  place-items: center;
+  box-sizing: border-box;
+  width: 30px;
+  height: 30px;
+  min-height: 30px;
+  padding: 5px;
+  border: 2px solid var(--ui-focus);
+  border-radius: 3px;
+  background: var(--help-close-fill);
+  color: var(--ui-text);
+  cursor: pointer;
+}
+.guided-help-close:hover { border-color: var(--ui-focus); background: var(--help-close-fill); filter: brightness(1.08); }
+.guided-help-close-icon {
+  display: block;
+  width: 16px;
+  height: 16px;
+  background: currentColor;
+  -webkit-mask: url('../assets/icons/cancel.svg') center / contain no-repeat;
+  mask: url('../assets/icons/cancel.svg') center / contain no-repeat;
+}
+.guided-help-load-error { position: fixed; z-index: 100; right: 12px; bottom: 50px; max-width: calc(100vw - 24px); margin: 0; padding: 8px; background: var(--ui-control-fill); color: var(--ui-text); border: 1px solid var(--ui-control-border); font-size: var(--ui-font-value); }
+.guided-help-dialog > .guided-help-toggle { z-index: 4; background: var(--ui-control-on); border-color: var(--ui-focus); }
+.guided-help-toggle:hover,
+.guided-help-navigation button:hover:not(:disabled) { border-color: var(--ui-focus); background: var(--ui-control-on); }
+.guided-help-dialog {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--c0);
+  color: var(--ui-text);
+  overflow: hidden;
+  font-family: var(--ui-font-family);
+  font-size: 13px;
+  line-height: 1.5;
+  overscroll-behavior: contain;
+}
+.guided-help-dialog::backdrop { background: transparent; }
+.guided-help-close:focus-visible,
+.guided-help-toggle:focus-visible,
+.guided-help-navigation button:focus-visible { outline: 2px solid var(--ui-focus); outline-offset: 2px; }
+.guided-help-toggle:hover:not(:disabled) { color: var(--ui-text); }
+.guided-help-toggle--pointer-focus:focus:not(:disabled) {
+  outline: none;
+  border-color: var(--ui-control-border);
+  background: var(--ui-control-fill);
+  color: var(--ui-text-label);
+}
+.guided-help-dim {
+  position: fixed;
+  z-index: 1;
+  background: var(--c94);
+  pointer-events: none;
+}
+.guided-help-highlight {
+  position: fixed;
+  z-index: 2;
+  box-sizing: border-box;
+  border: 3px solid var(--ui-focus);
+  pointer-events: none;
+}
+.guided-help-panel {
+  position: fixed;
+  z-index: 3;
+  left: 12px;
+  top: 12px;
+  display: flex;
+  flex-direction: column;
+  width: min(360px, calc(100vw - 24px));
+  max-height: calc(100dvh - 12px - var(--ui-floating-edge) - var(--ui-floating-control-height) - 12px);
+  box-sizing: border-box;
+  overflow: hidden;
+  overscroll-behavior: contain;
+  border: 1px solid var(--ui-control-border);
+  border-radius: 3px;
+  background: var(--ui-control-fill);
+  box-shadow: 0 4px 16px var(--c39);
+  overflow-wrap: anywhere;
+  scroll-behavior: auto;
+}
+.guided-help-text { flex: 1 1 auto; min-height: 0; overflow: auto; padding: 8px 12px 12px; overscroll-behavior: contain; }
+.guided-help-panel p { margin: 0; color: var(--ui-text-label); }
+.guided-help-panel h2 { margin: 0 0 8px; color: var(--ui-text); font-size: 16px; line-height: 1.3; }
+.guided-help-panel h2:focus { outline: none; }
+/* One continuous explanation box, not individual cards for each function. */
+.guided-help-detail { margin-top: 12px; }
+.guided-help-detail h3 { margin: 0 0 3px; font-size: 13px; font-weight: var(--ui-weight-label); line-height: 1.4; }
+.guided-help-panel .guided-help-unavailable { margin-top: 7px; color: var(--c160); font-size: 12px; }
+.guided-help-footer { display: grid; flex: 0 0 auto; gap: 8px; padding: 10px 12px 12px; border-top: 1px solid var(--ui-border); }
+.guided-help-navigation {
+  position: static;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  max-width: none;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.guided-help-navigation button {
+  min-width: 70px;
+  border: 2px solid var(--ui-focus);
+  background: var(--ui-control-on);
+  color: var(--ui-text);
+}
+.guided-help-navigation button:disabled { color: var(--ui-text-disabled); cursor: not-allowed; }
+.guided-help-progress { min-width: 36px; color: var(--ui-text-secondary); text-align: center; font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (max-width: 480px) {
+  .guided-help-footer { padding: 8px 10px 10px; }
+  .guided-help-navigation { gap: 6px; }
+  .guided-help-navigation button { min-width: 58px; padding-inline: 6px; }
+}
+/* Temporarily reveal existing compact panes, without changing saved inputs or UI state. */
+@media (max-width: 1179px) {
+  body:has(.guided-help-dialog[open][data-step-target='.calculator-tabs']) .calculator-tabs {
+    display: flex;
+    flex-wrap: nowrap;
+    bottom: auto;
+    max-height: calc(100dvh - 150px);
+    border-color: transparent;
+  }
+  body:has(.guided-help-dialog[open][data-step-target='.calculator-dice-host']) .calculator-dice-host {
+    display: block;
+    max-height: calc(100dvh - 150px);
+    overflow-y: auto;
+    border-color: transparent;
+  }
+  body:has(.guided-help-dialog[open][data-step-target='.calculator-tabs']) .calculator-tab-list {
+    min-width: 0;
+    margin-right: 0;
+    padding-right: 0;
+    scrollbar-gutter: auto;
+  }
+  body:has(.guided-help-dialog[open][data-step-target='.calculator-tabs']) .calculator-tab { min-width: 0; }
+  body:has(.guided-help-dialog[open][data-step-target='.calculator-dice-host']) .calculator-dice-probability-toy {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .guided-help-dialog,
+  .guided-help-dialog * { scroll-behavior: auto; animation: none; transition: none; }
+}
+

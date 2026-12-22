@@ -1,0 +1,6 @@
+/* Stable calculator stylesheet composition; owner order is intentional. calculator-main.tsx imports calculator-large-screen.css after this file. */
+@import './calculator-geometry.css';
+@import './calculator-shell-navigation.css';
+@import './calculator-form-controls.css';
+@import './calculator-results.css';
+@import './calculator-structure.css';

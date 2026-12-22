@@ -1,0 +1,32 @@
+/* Calculator-only geometry vocabulary. Regime values live on descendants of the
+   attack-input container so cqi resolves against calculator-attacks-zone rather
+   than attempting to style the container itself. Keep distinct control roles
+   separate even when their current dimensions happen to match. */
+.calculator-form-stack {
+  --calculator-control-height: 29px;
+  --calculator-stat-cell-width: 40px;
+  --calculator-target-health-cell-width: 60px;
+  --calculator-damage-subcell-width: var(--calculator-stat-cell-width);
+  --calculator-damage-divider-width: 12px;
+  --calculator-damage-group-width: calc(2 * var(--calculator-damage-subcell-width) + var(--calculator-damage-divider-width) + 8px);
+  --calculator-profile-row-gap: 11px;
+  --calculator-section-action-size: var(--calculator-control-height);
+}
+
+.calculator-profile-panel { --calculator-profile-search-size: 32px; }
+
+@container calculator-attack-inputs (min-width: 560px) {
+  .calculator-form-stack {
+    --calculator-control-height: clamp(29px, calc(13.70px + 2.73cqi), 34.2px);
+    --calculator-stat-cell-width: clamp(40px, calc(21.64px + 3.28cqi), 45px);
+    --calculator-target-health-cell-width: clamp(60px, calc(29.40px + 5.46cqi), 68.4px);
+    --calculator-damage-subcell-width: var(--calculator-stat-cell-width);
+    --calculator-damage-divider-width: clamp(12px, calc(5.88px + 1.09cqi), 14.4px);
+    --calculator-damage-group-width: calc(2 * var(--calculator-damage-subcell-width) + var(--calculator-damage-divider-width) + 8px);
+    --calculator-section-action-size: var(--calculator-control-height);
+  }
+
+  .calculator-profile-panel {
+    --calculator-profile-search-size: clamp(32px, calc(13.64px + 3.28cqi), 37.8px);
+  }
+}

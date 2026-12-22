@@ -1,0 +1,144 @@
+/* The preference changes only the stat controls, never the surrounding layout. */
+.calculator-workspace[data-stepper-preference="off"] .calculator-compact-step { display: none; }
+.calculator-workspace[data-stepper-preference="on"] .calculator-compact-step { display: inline-flex; }
+
+/* Keep the same narrow row geometry whether the symbols are visible or not. */
+@media (max-width: 459px) {
+  .calculator-workspace .calculator-form-stack { --calculator-damage-subcell-width: var(--calculator-stat-cell-width); }
+  .calculator-workspace :is(.calculator-shooter-primary-row, .calculator-fight-primary-row) {
+    --calculator-stat-cell-width: 40px;
+    --calculator-damage-subcell-width: var(--calculator-stat-cell-width);
+    --calculator-damage-group-width: calc(2 * var(--calculator-damage-subcell-width) + var(--calculator-damage-divider-width) + 8px);
+    width: 100%;
+    max-width: 100%;
+    margin-inline: 0;
+  }
+  .calculator-workspace .calculator-form-stack .calculator-compact-stat > .calculator-value-combobox:has(> .calculator-compact-step) { width: var(--calculator-stat-cell-width); }
+  .calculator-workspace .calculator-target-defense-row > .calculator-compact-stat { margin-left: 0; }
+  .calculator-workspace .calculator-target-defense-row > .calculator-compact-stat:nth-child(2) { margin-left: calc(var(--calculator-stat-cell-width) + 8px); }
+  .calculator-workspace .calculator-target-defense-row--without-health > .calculator-compact-stat { margin-left: 0; }
+  .calculator-workspace .calculator-target-defense-row > .calculator-target-primary-toggle { width: calc(100% - 2 * var(--calculator-stat-cell-width) - 77px); }
+  .calculator-workspace .calculator-target-defense-row--without-health > .calculator-target-primary-toggle { width: calc(100% - var(--calculator-stat-cell-width) - 69px); }
+}
+
+/* Give neighboring symbols breathing room by taking width from the flexible
+   toggle/mode tracks, without moving essential controls to different rows. */
+@media (max-width: 459px) {
+  .calculator-workspace:not([data-stepper-preference="off"]) :is(.calculator-shooter-primary-row, .calculator-fight-primary-row) { --calculator-damage-divider-width: 20px; }
+  .calculator-workspace:not([data-stepper-preference="off"]) .calculator-target-defense-row > .calculator-compact-stat:nth-child(2) { margin-left: calc(var(--calculator-stat-cell-width) + 16px); }
+  .calculator-workspace:not([data-stepper-preference="off"]) .calculator-target-defense-row > .calculator-target-primary-toggle { width: calc(100% - 2 * var(--calculator-stat-cell-width) - 85px); }
+  .calculator-workspace:not([data-stepper-preference="off"]) .calculator-target-defense-row--without-health > .calculator-target-primary-toggle { width: calc(100% - var(--calculator-stat-cell-width) - 77px); }
+}
+@media (min-width: 460px) and (max-width: 631px) {
+  /* Keep the edge circles inside the scroller while preserving aligned rows. */
+  .calculator-workspace[data-stepper-preference="on"] .calculator-main { margin-inline: -9px; padding-inline: 9px; }
+  .calculator-workspace[data-stepper-preference="on"] .calculator-main .calculator-result-summary,
+  .calculator-workspace[data-stepper-preference="on"] .calculator-main > .calculator-compact-toolbar { box-shadow: -9px 0 0 var(--c89), 9px 0 0 var(--c89); }
+  .calculator-workspace[data-stepper-preference="on"] .calculator-form-stack { --calculator-damage-divider-width: 20px; }
+  .calculator-workspace[data-stepper-preference="on"] .calculator-form-columns .calculator-shooter-profile-panel {
+    grid-template-columns: calc(var(--calculator-stat-cell-width) + 11px) calc(var(--calculator-stat-cell-width) + 11px) calc(var(--calculator-damage-group-width) + 10px) calc(var(--calculator-stat-cell-width) + 11px) minmax(108px, 1fr);
+  }
+  .calculator-workspace[data-stepper-preference="on"] .calculator-form-columns .calculator-target-profile-panel {
+    grid-template-columns: calc(var(--calculator-stat-cell-width) + 11px) calc(var(--calculator-stat-cell-width) + 11px) 64px 92px minmax(90px, 1fr) !important;
+  }
+  .calculator-workspace[data-stepper-preference="on"] .calculator-form-columns .calculator-target-profile-panel:has(> .calculator-target-defense-row--without-health) {
+    grid-template-columns: calc(var(--calculator-stat-cell-width) + 11px) 64px 100px minmax(90px, 1fr) !important;
+  }
+  .calculator-workspace[data-stepper-preference="on"] .calculator-form-columns .calculator-fight-profile-panel {
+    grid-template-columns: repeat(3, calc(var(--calculator-stat-cell-width) + 11px)) var(--calculator-damage-group-width) minmax(122px, 1fr) !important;
+  }
+}
+@media (min-width: 632px) and (max-width: 1420px) {
+  .calculator-workspace[data-stepper-preference="on"] .calculator-form-stack { --calculator-damage-divider-width: 20px; }
+}
+@media (min-width: 632px) {
+  .calculator-workspace[data-stepper-preference="on"] .calculator-form-stack :is(.calculator-shooter-primary-row, .calculator-fight-primary-row) { column-gap: 7px; }
+  .calculator-workspace[data-stepper-preference="on"] .calculator-target-defense-row {
+    grid-template-columns: calc(var(--calculator-stat-cell-width) + 8px) calc(var(--calculator-stat-cell-width) + 8px) var(--calculator-target-health-cell-width) minmax(0, 1fr);
+  }
+  .calculator-workspace[data-stepper-preference="on"] .calculator-target-defense-row--without-health {
+    grid-template-columns: calc(var(--calculator-stat-cell-width) + 8px) minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+@media (width > 1420px) {
+  @container calculator-attack-inputs (max-width: 1139px) {
+    .calculator-workspace[data-stepper-preference="on"] .calculator-form-stack { --calculator-damage-divider-width: 20px; }
+  }
+  @container calculator-attack-inputs (min-width: 1140px) {
+    .calculator-workspace[data-stepper-preference="on"] .calculator-form-stack { --calculator-damage-divider-width: 20px; }
+    .calculator-workspace[data-stepper-preference="on"] .calculator-shooter-profile-panel {
+      grid-template-columns: repeat(2, calc(var(--calculator-stat-cell-width) + 10px)) calc(var(--calculator-damage-group-width) + 10px) calc(var(--calculator-stat-cell-width) + 10px) repeat(2, minmax(0, 1fr));
+    }
+    .calculator-workspace[data-stepper-preference="on"] .calculator-target-profile-panel {
+      grid-template-columns: calc(var(--calculator-stat-cell-width) + 10px) calc(var(--calculator-stat-cell-width) + 10px) var(--calculator-target-health-cell-width) 92px minmax(max-content, 1fr) 153px;
+    }
+    .calculator-workspace[data-stepper-preference="on"] .calculator-target-profile-panel:has(> .calculator-target-defense-row--without-health) {
+      grid-template-columns: calc(var(--calculator-stat-cell-width) + 10px) var(--calculator-target-health-cell-width) 92px minmax(max-content, 1fr) 153px;
+    }
+    .calculator-workspace[data-stepper-preference="on"] .calculator-fight-profile-panel {
+      grid-template-columns: repeat(3, calc(var(--calculator-stat-cell-width) + 10px)) var(--calculator-damage-group-width) 153px minmax(0, 1fr);
+    }
+  }
+}
+
+/* Absolute buttons straddle the input edges without changing their grid track. */
+.calculator-workspace .calculator-compact-step {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  width: 18px;
+  height: var(--calculator-control-height);
+  min-height: var(--calculator-control-height);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ui-text);
+  font-size: 0;
+  line-height: 1;
+  align-items: center;
+  justify-content: center;
+}
+.calculator-workspace .calculator-compact-step::before {
+  position: absolute;
+  top: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 16px;
+  height: 16px;
+  border: 1px solid var(--ui-mode-shoot-border);
+  border-radius: 50%;
+  background: var(--ui-mode-shoot-fill);
+  transform: translateY(-50%);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1;
+  pointer-events: none;
+}
+.calculator-workspace .calculator-compact-step:first-child { left: -3px; margin: 0; transform: none; }
+.calculator-workspace .calculator-compact-step:first-child::before { content: '−'; left: -3px; }
+.calculator-workspace .calculator-value-combobox > input + .calculator-compact-step { right: -3px; margin: 0; transform: none; }
+.calculator-workspace .calculator-value-combobox > input + .calculator-compact-step::before { content: '+'; right: -3px; }
+.calculator-workspace .calculator-compact-step:hover:not(:disabled) { color: var(--ui-focus); }
+.calculator-workspace .calculator-compact-step:focus-visible { outline: 1px dotted var(--ui-focus); outline-offset: 1px; }
+.calculator-workspace .calculator-compact-step:disabled { color: var(--ui-text-disabled); opacity: .5; cursor: not-allowed; }
+.calculator-workspace .calculator-form-stack .calculator-mode-stat .calculator-number-control:has(> .calculator-compact-step) > input { flex: 1 1 0; width: 100%; min-width: 0; }
+/* Narrow mode editors need a free center for opening the numeric menu. */
+.calculator-workspace .calculator-mode-stat .calculator-compact-step { top: 0; width: 12px; height: 100%; min-height: 0; }
+.calculator-workspace .calculator-mode-stat:has(.calculator-compact-step) { padding-right: 9px; }
+.calculator-workspace .calculator-rule-mode-stat:has(.calculator-compact-step) { grid-template-columns: minmax(max-content, 1fr) 28px 28px; column-gap: 8px; }
+.calculator-workspace .calculator-form-stack .calculator-rule-mode-stat > .calculator-value-combobox:has(> .calculator-compact-step) { width: 28px; }
+@media (max-width: 459px) {
+  .calculator-workspace:not([data-stepper-preference="off"]) .calculator-fight-settings:has(.calculator-rule-mode-stat .calculator-compact-step) { grid-template-columns: minmax(0, 1fr) minmax(165px, 1fr); }
+}
+.calculator-workspace .calculator-compact-step:not(:disabled):active { background: transparent; filter: none; box-shadow: none; }
+.calculator-workspace .calculator-compact-step:not(:disabled):active::before { transform: translateY(-50%) scale(1.1); }
+@media (prefers-reduced-motion: no-preference) {
+  .calculator-workspace .calculator-compact-step::before { transition: transform 100ms ease; }
+}
+@media (hover: none) {
+  .calculator-workspace .calculator-compact-step:hover:not(:disabled) { color: var(--ui-text); }
+  .calculator-workspace .calculator-compact-step:active:not(:disabled) { color: var(--ui-focus); }
+}

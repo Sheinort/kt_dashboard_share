@@ -1,0 +1,264 @@
+/* Above-reference desktop layout only. 1420px is the measured reference width.
+   Keep reference fonts/stat-track/gaps. Form heights interpolate from 31.04px
+   at 1420px to 37.04px at 2560px; DMG matches A/WS dimensions. Square controls
+   retain equal axes. Side tracks grow by the same ratio, with bounded caps.
+   At <=1420px this owner has no effect. */
+@media (width > 1420px) {
+  .calculator-workspace {
+    --calculator-large-unit: 1px;
+    --ui-font-control: calc(11 * var(--calculator-large-unit));
+    --ui-font-value: calc(12 * var(--calculator-large-unit));
+    --ui-font-secondary: calc(11 * var(--calculator-large-unit));
+    --ui-font-label: calc(10 * var(--calculator-large-unit));
+    --ui-font-result-label: calc(14 * var(--calculator-large-unit));
+    --ui-font-result-value: calc(15 * var(--calculator-large-unit));
+    --ui-gap: calc(8 * var(--calculator-large-unit));
+    --ui-control-padding: calc(8 * var(--calculator-large-unit));
+
+    /* Side tracks grow by the control-height ratio (37.04 / 31.04),
+       with the same 1420px and 2560px endpoints and a bounded maximum. */
+    --calculator-tabs-track: clamp(250px, calc(189.806022789px + 4.239012480vw), 298.324742268px);
+    --calculator-results-track: clamp(434.52px, calc(329.898052089px + 7.367742811vw), 518.512268041px);
+    & .calculator-layout { grid-template-columns: var(--calculator-tabs-track) minmax(0, 1fr); }
+    & .calculator-main {
+      /* Preserve the results-zone's existing 8px inline overhang. */
+      grid-template-columns: minmax(0, 1fr) var(--calculator-results-track);
+    }
+    & .calculator-attacks-zone { grid-column: 1; grid-row: 1; }
+    & .calculator-results-zone { grid-column: 2; grid-row: 1; }
+    & .calculator-form-stack {
+      /* Reference values at a 635px calculator-attack-inputs content width. */
+      /* 31.04px: original A/WS height at 1420px. 37.04px: measured
+         fullscreen Severe height at 2560px. Interpolate without a fit-query jump. */
+      --calculator-control-height: clamp(31.04px, calc(23.566315789px + 0.526315789vw), 37.04px);
+      --calculator-stat-cell-width: 42.47px;
+      --calculator-target-health-cell-width: 64.07px;
+      --calculator-damage-subcell-width: var(--calculator-stat-cell-width);
+      --calculator-damage-divider-width: 12.80px;
+      --calculator-damage-group-width: calc(2 * var(--calculator-damage-subcell-width) + var(--calculator-damage-divider-width) + 8px);
+      --calculator-profile-row-gap: 11px;
+      --calculator-section-action-size: var(--calculator-control-height);
+      width: min(100%, 574.27px);
+      margin-inline: auto;
+    }
+
+    /* Keep tab/Dice typography and icons at their reference scale; the enclosing
+       side tracks grow independently without enlarging these icons. */
+    & .calculator-tab { padding: calc(9 * var(--calculator-large-unit)) calc(42 * var(--calculator-large-unit)) calc(9 * var(--calculator-large-unit)) calc(10 * var(--calculator-large-unit)); }
+    & .calculator-tab-close { width: calc(36 * var(--calculator-large-unit)); height: calc(36 * var(--calculator-large-unit)); }
+    & .calculator-tab-close .calculator-toggle-icon { width: calc(22 * var(--calculator-large-unit)); height: calc(22 * var(--calculator-large-unit)); }
+    & .calculator-tab-icon { flex-basis: calc(18 * var(--calculator-large-unit)); width: calc(18 * var(--calculator-large-unit)); height: calc(18 * var(--calculator-large-unit)); }
+    & .calculator-tab-icon .calculator-toggle-icon { width: calc(12 * var(--calculator-large-unit)); height: calc(12 * var(--calculator-large-unit)); }
+    & .calculator-add-tab { min-height: calc(36 * var(--calculator-large-unit)); }
+    & .calculator-dice-probability-toy {
+      --calculator-dice-heading-size: calc(15 * var(--calculator-large-unit));
+      --calculator-dice-phrase-size: calc(13 * var(--calculator-large-unit));
+      --calculator-dice-control-gap: calc(10 * var(--calculator-large-unit));
+    }
+    & .calculator-dice-question-line { grid-template-columns: max-content calc(40 * var(--calculator-large-unit)) max-content calc(40 * var(--calculator-large-unit)) calc(40 * var(--calculator-large-unit)); }
+    & .calculator-dice-question-content .calculator-dice-required,
+    & .calculator-dice-question-content select { width: calc(40 * var(--calculator-large-unit)); }
+    & .calculator-dice-line input,
+    & .calculator-dice-line select,
+    & .calculator-dice-line .calculator-value-combobox > input { min-height: 28px; font-size: var(--ui-font-value); }
+    & .calculator-dice-line + .calculator-dice-line { margin-top: calc(10 * var(--calculator-large-unit)); }
+
+    /* Freeze the input controls at their 1420px reference sizing. */
+    & .calculator-card-heading { min-height: 36.47px; }
+    & .calculator-card-heading h3 { font-size: 16.8px; }
+    & .calculator-profile-title { gap: 8.8px; }
+    & .calculator-compact-stat-row { gap: 12.23px; }
+    & .calculator-state-button { gap: 6.8px; }
+    & .calculator-shooter-mode-row,
+    & .calculator-target-options-row { gap: 12.23px; }
+    & .calculator-target-defense-row { gap: 7.8px; }
+    & .calculator-section-actions { gap: 0; }
+    & .calculator-section-actions > button { padding: calc(5 * var(--calculator-large-unit)) calc(7 * var(--calculator-large-unit)); font-size: var(--ui-font-control); }
+    & .calculator-section-actions .calculator-use-count { flex-basis: calc(40 * var(--calculator-large-unit)); width: calc(40 * var(--calculator-large-unit)); }
+    & .calculator-section-actions .calculator-toggle-icon { flex-basis: calc(15 * var(--calculator-large-unit)); width: calc(15 * var(--calculator-large-unit)); height: calc(15 * var(--calculator-large-unit)); }
+    & .calculator-profile-panel { --calculator-profile-search-size: var(--calculator-control-height); }
+    & .calculator-profile-title { min-height: 20px; }
+    & .calculator-profile-title h4 { font-size: 14.8px; }
+    & .calculator-profile-combobox > input { min-height: var(--calculator-profile-search-size); padding: 6.43px 8.8px; font-size: 12.8px; }
+    & .calculator-field.calculator-compact-stat,
+    & .calculator-compact-stat > span:first-child,
+    & .calculator-damage-stat { font-size: 10.8px; }
+    & .calculator-compact-stat .calculator-number-control input,
+    & .calculator-compact-stat > .calculator-value-combobox { flex-basis: var(--calculator-stat-cell-width); width: var(--calculator-stat-cell-width); }
+    & .calculator-compact-stat .calculator-number-control input,
+    & .calculator-compact-stat .calculator-value-combobox > input,
+    & .calculator-compact-stat .calculator-number-suffix { min-height: var(--calculator-control-height); font-size: 12.8px; }
+    & .calculator-fight-primary-row { grid-template-columns: repeat(3, var(--calculator-stat-cell-width)) minmax(var(--calculator-damage-group-width), max-content); }
+    & .calculator-shooter-primary-row { grid-template-columns: var(--calculator-stat-cell-width) var(--calculator-stat-cell-width) minmax(var(--calculator-damage-group-width), max-content) var(--calculator-stat-cell-width); }
+    & .calculator-fight-primary-row .calculator-damage-stat,
+    & .calculator-shooter-primary-row .calculator-damage-stat,
+    & .calculator-damage-control { width: var(--calculator-damage-group-width); min-width: var(--calculator-damage-group-width); max-width: var(--calculator-damage-group-width); }
+    & .calculator-damage-control { grid-template-columns: var(--calculator-damage-subcell-width) var(--calculator-damage-divider-width) var(--calculator-damage-subcell-width); column-gap: calc(4 * var(--calculator-large-unit)); }
+    & .calculator-damage-control > .calculator-value-combobox,
+    & .calculator-compact-stat .calculator-damage-control input { flex-basis: var(--calculator-damage-subcell-width); width: var(--calculator-damage-subcell-width); }
+    & .calculator-damage-divider { height: var(--calculator-control-height); }
+    & .calculator-field.calculator-mode-stat:not(.calculator-lethal-stat),
+    & .calculator-field.calculator-cov-mode-stat,
+    & .calculator-state-button,
+    & .calculator-checkbox--labeled { height: var(--calculator-control-height); min-height: var(--calculator-control-height); }
+    & .calculator-toggle-field-label,
+    & .calculator-cov-mode-stat .calculator-toggle-field-label { height: 25.04px; font-size: 11.43px; line-height: 15.23px; }
+    & .calculator-reroll-trigger,
+    & .calculator-fight-strategy-field select { min-height: var(--calculator-control-height); padding: 5.43px 7.8px; font-size: 11.8px; line-height: 18.23px; }
+    & .calculator-field.calculator-rule-mode-stat { grid-template-columns: minmax(max-content, 1fr) 28px 28px; }
+    & .calculator-field.calculator-rule-mode-stat > .calculator-value-combobox { flex-basis: 28px; width: 28px; }
+    & .calculator-rule-mode-stat .calculator-value-combobox > input { min-height: 0; width: 100%; }
+    & .calculator-target-defense-row { grid-template-columns: var(--calculator-stat-cell-width) var(--calculator-stat-cell-width) var(--calculator-target-health-cell-width) minmax(0, 1fr); }
+    & .calculator-target-defense-row--without-health { grid-template-columns: var(--calculator-stat-cell-width) minmax(0, 1fr) minmax(0, 1fr); }
+    & .calculator-target-options-row { grid-template-columns: minmax(96px, 1fr) minmax(144px, 1.5fr); }
+    & .calculator-state-button { font-size: 11.8px; }
+    & .calculator-state-button .calculator-toggle-icon { width: 16.8px; height: 16.8px; }
+    & .calculator-rules--buttons .calculator-rule-state-button { height: var(--calculator-control-height); min-height: var(--calculator-control-height); white-space: nowrap; }
+    & .calculator-fight-settings { gap: calc(11 * var(--calculator-large-unit)); margin-top: calc(11 * var(--calculator-large-unit)); }
+    & .calculator-profile-row + .calculator-profile-row { margin-top: var(--calculator-profile-row-gap); }
+    & .calculator-rules { margin-top: var(--calculator-profile-row-gap); }
+    & .calculator-add-section { min-height: 38px; font-size: 11.8px; }
+    & .calculator-value-option,
+    & .calculator-reroll-menu > button { min-height: calc(28 * var(--calculator-large-unit)); }
+    & .calculator-rule-menu .calculator-rule-tile { min-height: 33px; font-size: 12px; }
+    & .calculator-rule-search { min-height: 34px; }
+
+    /*
+     * Shared fit threshold: Fight is the limiting primary row. At reference
+     * sizing it needs 3*42.47 + 105.74 + 153 + 132 + 5*7 = 553.15px per
+     * profile (DMG now uses two full stat-width fields; 153px covers Reduce-Norm).
+     * Add the existing 28px gutter: 2*553.15 + 28 = 1134.3px. The 1140px
+     * threshold gives each profile 556px, leaving 2.85px of fit tolerance.
+     * Container width, not viewport width, is authoritative; one query
+     * switches both profiles in either mode.
+     * display:contents changes only layout boxes, never the input DOM nodes.
+     */
+    @container calculator-attack-inputs (min-width: 1140px) {
+      & .calculator-form-stack {
+        width: min(100%, 1140px);
+        margin-inline: auto;
+      }
+      & .calculator-shoot-columns .calculator-profile-panel {
+        display: grid;
+        grid-template-rows: auto auto auto auto;
+        /* Fill the equal-width profile panels, not unequal intrinsic row widths.
+           Centering fixed tracks inset Shooter farther than Target and detached
+           both profile edges from the toolbar and central divider. */
+        justify-content: stretch;
+        column-gap: 7px;
+        row-gap: 0;
+        align-content: start;
+      }
+      & .calculator-shooter-profile-panel {
+        grid-template-columns: 42.47px 42.47px var(--calculator-damage-group-width) 42.47px repeat(2, minmax(0, 1fr));
+      }
+      & .calculator-target-profile-panel {
+        grid-template-columns: 42.47px 42.47px 64.07px 100px minmax(max-content, 1fr) 153px;
+      }
+      & .calculator-target-profile-panel:has(> .calculator-target-defense-row--without-health) {
+        grid-template-columns: 42.47px 64.07px 100px minmax(max-content, 1fr) 153px;
+      }
+      & .calculator-shoot-columns .calculator-profile-title { grid-row: 1; grid-column: 1 / -1; }
+      & .calculator-shoot-columns .calculator-profile-search-row { grid-row: 2; grid-column: 1 / -1; }
+
+      & .calculator-shooter-primary-row,
+      & .calculator-shooter-mode-row,
+      & .calculator-target-defense-row,
+      & .calculator-target-options-row { display: contents; }
+      & .calculator-shooter-primary-row > :nth-child(1) { grid-row: 3; grid-column: 1; }
+      & .calculator-shooter-primary-row > :nth-child(2) { grid-row: 3; grid-column: 2; }
+      & .calculator-shooter-primary-row > :nth-child(3) { grid-row: 3; grid-column: 3; }
+      & .calculator-shooter-primary-row > :nth-child(4) { grid-row: 3; grid-column: 4; }
+      & .calculator-shooter-mode-row > :nth-child(1) { grid-row: 3; grid-column: 5; }
+      & .calculator-shooter-mode-row > :nth-child(2) { grid-row: 3; grid-column: 6; }
+      & .calculator-shooter-mode-row > .calculator-mode-stat,
+      & .calculator-target-options-row > .calculator-cov-mode-stat {
+        width: 100%;
+        min-width: 0;
+      }
+      & .calculator-shooter-mode-row .calculator-toggle-field-label,
+      & .calculator-target-options-row .calculator-toggle-field-label {
+        flex: 0 0 auto;
+        min-width: max-content;
+      }
+
+      & .calculator-target-defense-row > .calculator-compact-stat:first-child { grid-row: 3; grid-column: 1; }
+      & .calculator-target-defense-row > .calculator-compact-stat:nth-child(2) { grid-row: 3; grid-column: 2; }
+      & .calculator-target-defense-row > .calculator-target-secondary-toggle { grid-row: 3; grid-column: 3; }
+      & .calculator-target-defense-row > .calculator-target-primary-toggle { grid-row: 3; grid-column: 4; }
+      & .calculator-target-defense-row--without-health > .calculator-compact-stat { grid-row: 3; grid-column: 1; }
+      & .calculator-target-defense-row--without-health > .calculator-target-secondary-toggle { grid-row: 3; grid-column: 2; }
+      & .calculator-target-defense-row--without-health > .calculator-target-primary-toggle { grid-row: 3; grid-column: 3; }
+      & .calculator-target-defense-row--without-health + .calculator-target-options-row > :first-child { grid-row: 3; grid-column: 4; }
+      & .calculator-target-defense-row--without-health + .calculator-target-options-row > :last-child { grid-row: 3; grid-column: 5; }
+      & .calculator-target-options-row > :first-child { grid-row: 3; grid-column: 5; }
+      & .calculator-target-options-row > :last-child { grid-row: 3; grid-column: 6; }
+
+      & .calculator-shooter-primary-row > *,
+      & .calculator-shooter-mode-row > *,
+      & .calculator-target-defense-row > *,
+      & .calculator-target-options-row > *,
+      & .calculator-fight-primary-row > *,
+      & .calculator-fight-strategy-row,
+      & .calculator-fight-settings-reduction > .calculator-rule-mode-stat { align-self: end; }
+
+      /* Match the secondary-row split on both sides independently of the
+         different stat tracks above it. */
+      & .calculator-shooter-reroll-row,
+      & .calculator-target-reroll-row { grid-row: 4; grid-column: 1 / -1; justify-self: start; width: calc((100% - 7px) / 2); margin-top: 11px; }
+      & .calculator-shoot-columns .calculator-rules { grid-row: 4; grid-column: 1 / -1; justify-self: end; width: calc((100% - 7px) / 2); margin-top: 11px; }
+      & .calculator-shoot-columns .calculator-profile-panel:has(> .calculator-rules[data-rule-presentation="buttons"]) { grid-template-rows: auto auto auto auto auto; }
+      & .calculator-shooter-profile-panel:has(> .calculator-rules[data-rule-presentation="buttons"]) > .calculator-shooter-reroll-row,
+      & .calculator-target-profile-panel:has(> .calculator-rules[data-rule-presentation="buttons"]) > .calculator-target-reroll-row { grid-row: 4; grid-column: 1 / -1; justify-self: stretch; width: 100%; }
+      & .calculator-shoot-columns .calculator-profile-panel:has(> .calculator-rules[data-rule-presentation="buttons"]) > .calculator-rules { grid-row: 5; grid-column: 1 / -1; justify-self: stretch; width: 100%; }
+
+      & .calculator-fight-profile-panel {
+        display: grid;
+        grid-template-columns: 42.47px 42.47px 42.47px var(--calculator-damage-group-width) 153px minmax(132px, 1fr);
+        grid-template-rows: auto auto auto auto;
+        column-gap: 7px;
+        row-gap: 0;
+        align-content: start;
+      }
+      & .calculator-fight-profile-panel > .calculator-profile-title { grid-row: 1; grid-column: 1 / -1; }
+      & .calculator-fight-profile-panel > .calculator-profile-search-row { grid-row: 2; grid-column: 1 / -1; }
+      & .calculator-fight-primary-row,
+      & .calculator-fight-settings,
+      & .calculator-fight-settings-primary,
+      & .calculator-fight-settings-reduction { display: contents; }
+      & .calculator-fight-primary-row > :nth-child(1) { grid-row: 3; grid-column: 1; }
+      & .calculator-fight-primary-row > :nth-child(2) { grid-row: 3; grid-column: 2; }
+      & .calculator-fight-primary-row > :nth-child(3) { grid-row: 3; grid-column: 3; }
+      & .calculator-fight-primary-row > :nth-child(4) { grid-row: 3; grid-column: 4; }
+      & .calculator-fight-strategy-row { grid-row: 3; grid-column: 6; }
+      & .calculator-fight-strategy-field select { min-width: 0; }
+      & .calculator-fight-settings-reduction > .calculator-rule-mode-stat {
+        grid-row: 3;
+        grid-column: 5;
+        width: 153px;
+        min-width: 153px;
+        max-width: 153px;
+      }
+      & .calculator-fight-settings-primary > .calculator-reroll-field { grid-row: 4; grid-column: 1 / 5; margin-top: 11px; }
+      & .calculator-fight-profile-panel > .calculator-rules { grid-row: 4; grid-column: 5 / -1; margin-top: 11px; }
+      & .calculator-fight-profile-panel:has(> .calculator-rules[data-rule-presentation="buttons"]) { grid-template-rows: auto auto auto auto auto; }
+      & .calculator-fight-profile-panel:has(> .calculator-rules[data-rule-presentation="buttons"]) > .calculator-fight-settings > .calculator-fight-settings-primary > .calculator-reroll-field { grid-row: 4; grid-column: 1 / -1; }
+      & .calculator-fight-profile-panel:has(> .calculator-rules[data-rule-presentation="buttons"]) > .calculator-rules { grid-row: 5; grid-column: 1 / -1; }
+    }
+
+    /* Result fills remain percentage-based while all surrounding metrics are fixed. */
+    & .calculator-results {
+      --calculator-result-section-gap: calc(12 * var(--calculator-large-unit));
+      --calculator-result-meter-height: calc(34 * var(--calculator-large-unit));
+      --calculator-result-track-height: calc(11 * var(--calculator-large-unit));
+    }
+    & .calculator-result-summary--fight h4,
+    & .calculator-results-section-heading h4 { font-size: calc(16 * var(--calculator-large-unit)); line-height: calc(20 * var(--calculator-large-unit)); }
+    & .calculator-result-bar-label { line-height: calc(18 * var(--calculator-large-unit)); }
+    & .calculator-result-number { line-height: calc(20 * var(--calculator-large-unit)); }
+    & .calculator-health-chart-heading--compact h5 { line-height: calc(15 * var(--calculator-large-unit)); }
+    & .calculator-distribution-table tbody tr { height: calc(28 * var(--calculator-large-unit)); }
+    & .calculator-health-value-column { width: calc(20 * var(--calculator-large-unit)); }
+    & .calculator-shoot-attack-header h5 { font-size: calc(14 * var(--calculator-large-unit)); line-height: calc(18 * var(--calculator-large-unit)); }
+  }
+}

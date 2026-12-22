@@ -1,0 +1,326 @@
+/* Calculator workspace structure owner.
+   Desktop keeps the left navigation, input area, and results split; <=1242px
+   stacks the results flow; <=900px gives the compact shell its own scroll surface.
+   This extraction preserves established tracks and does not retune control geometry. */
+.calculator-workspace {
+  --calculator-floating-clearance: calc(var(--ui-floating-edge) + var(--ui-floating-control-height) + var(--ui-floating-gap));
+  background: radial-gradient(circle at 70% 12%, var(--c91), var(--c0) 34%), var(--c89);
+  flex-direction: column;
+  height: 100vh;
+  min-height: 0;
+  padding: 12px 18px 18px;
+  display: flex;
+  overflow: hidden;
+}
+.calculator-layout {
+  display: grid;
+  align-items: stretch;
+  position: relative;
+  flex: 1 1 auto;
+  grid-template-columns: 250px minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr) auto;
+  min-height: 0;
+  height: auto;
+  background: var(--c73);
+}
+.calculator-main {
+  display: grid;
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  grid-template-columns: 560px minmax(0, 1fr) 360px minmax(0, .72fr);
+  grid-template-rows: minmax(0, 1fr);
+  gap: 0;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  padding: 4px 8px 24px 28px;
+}
+.calculator-results-zone {
+  grid-column: 3 / span 2;
+  grid-row: 1 / span 2;
+  min-width: 0;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  margin-right: -8px;
+  padding: 0 0 var(--calculator-floating-clearance);
+  scroll-padding-bottom: var(--calculator-floating-clearance);
+  border-left: 1px solid var(--row-rule);
+  scrollbar-gutter: auto;
+}
+.calculator-results-zone .calculator-calculation-status { margin-top: 0; }
+.calculator-results-zone > .calculator-results { padding-top: 4px; margin-top: 0; border: 0; background: var(--c0); }
+.calculator-attacks-zone {
+  grid-column: 1 / span 2;
+  grid-row: 1;
+  min-width: 0;
+  min-height: 0;
+  padding: 0 24px var(--calculator-floating-clearance) 0;
+  scroll-padding-bottom: var(--calculator-floating-clearance);
+  overflow: hidden auto;
+  scrollbar-gutter: stable;
+  container: calculator-attack-inputs / inline-size;
+}
+.calculator-form-stack {
+  display: block;
+  gap: 12px;
+  width: min(100%, clamp(532px, 218.4px + 56cqi, 638.4px));
+  margin-inline: auto;
+}
+
+/* Wide-only vertical distribution. The attacks zone remains the sole scroller
+   and query container; this uncontained wrapper can grow into spare height
+   while its natural-height stack and pseudo spacers remain scroll-reachable. */
+@media (width > 1420px) {
+  .calculator-attacks-zone {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .calculator-attacks-zone > .notice {
+    flex: 0 0 auto;
+  }
+
+  .calculator-input-alignment {
+    display: flex;
+    flex: 1 0 auto;
+    flex-direction: column;
+  }
+
+  .calculator-input-alignment > .calculator-form-stack {
+    flex: 0 0 auto;
+  }
+
+  /* Match the same media + named-container activation as the paired-row
+     layout. Count cards, not enabled rows or their repeated-use values. */
+  @container calculator-attack-inputs (min-width: 1140px) {
+    .calculator-input-alignment:has(> .calculator-form-stack[data-section-count="1"])::before,
+    .calculator-input-alignment:has(> .calculator-form-stack[data-section-count="1"])::after {
+      content: "";
+      min-height: 0;
+      pointer-events: none;
+    }
+
+    /* One card sits high; two or more remain at the ordinary top inset. */
+    .calculator-input-alignment:has(> .calculator-form-stack[data-section-count="1"])::before { flex: 1 0 0; }
+    .calculator-input-alignment:has(> .calculator-form-stack[data-section-count="1"])::after { flex: 9 0 0; }
+
+    .calculator-input-alignment:has(> .calculator-form-stack[data-section-count="2"])::before,
+    .calculator-input-alignment:has(> .calculator-form-stack[data-section-count="3"])::before,
+    .calculator-input-alignment:has(> .calculator-form-stack[data-section-count="4"])::before,
+    .calculator-input-alignment:has(> .calculator-form-stack[data-section-count="5"])::before {
+      content: "";
+      flex: 0 0 0;
+      pointer-events: none;
+    }
+
+    .calculator-input-alignment:has(> .calculator-form-stack[data-section-count="2"])::after,
+    .calculator-input-alignment:has(> .calculator-form-stack[data-section-count="3"])::after,
+    .calculator-input-alignment:has(> .calculator-form-stack[data-section-count="4"])::after,
+    .calculator-input-alignment:has(> .calculator-form-stack[data-section-count="5"])::after {
+      content: "";
+      flex: 1 0 0;
+      pointer-events: none;
+    }
+  }
+}
+
+@media (max-width: 1242px) {
+  .calculator-main {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    grid-auto-rows: max-content;
+    align-content: start;
+    min-height: 0;
+    padding-bottom: calc(24px + var(--calculator-floating-clearance));
+    scroll-padding-bottom: var(--calculator-floating-clearance);
+    overflow: hidden auto;
+    container: calculator-main-results / inline-size;
+  }
+  /* Flattening removes the results host's box and named container. Result
+     insets/sizing live in calculator-results.css; calculator-main is the
+     surviving calculator-main-results container in this compact regime. */
+  .calculator-results-zone,
+  .calculator-results-zone > .calculator-results:not(.calculator-results--loading) { display: contents; }
+  .calculator-results-zone .calculator-calculation-status { order: 0; margin: 0 12px 8px 0; }
+  .calculator-result-summary {
+    order: 1;
+    padding: 0;
+  }
+  .calculator-results-zone > .calculator-results--loading {
+    order: 1;
+    padding: 0;
+  }
+  .calculator-attacks-zone {
+    grid-column: 1;
+    grid-row: auto;
+    grid-area: auto / 1;
+    align-self: start;
+    order: 2;
+    width: 100%;
+    height: max-content;
+    min-height: 0;
+    padding: 12px 12px 0 0;
+    scroll-padding-bottom: 0;
+    border-top: 1px solid var(--row-rule);
+    overflow: visible;
+  }
+  .calculator-intermediate-results {
+    order: 3;
+    padding: 0;
+  }
+  .calculator-results > .calculator-health-chart,
+  .calculator-fight-ending-health {
+    order: 4;
+    padding-top: 0;
+  }
+}
+@media (max-width: 959px) {
+  .calculator-layout { display: flex; flex-direction: column; height: auto; min-height: 0; }
+  .calculator-main {
+    flex: auto;
+    grid-area: auto / 1;
+    min-height: 0;
+    padding-left: 0;
+    overflow: hidden auto;
+  }
+  .calculator-main > .calculator-compact-toolbar { order: 0; padding-bottom: 8px; }
+}
+
+/* Keep the established desktop attack-zone scroller and gutter. */
+.calculator-attacks-zone {
+  padding-right: 24px;
+  overflow: hidden auto;
+  scrollbar-gutter: stable;
+}
+
+/* Preserve the reference relationship below the old results-stack edge.
+   At the tighter fit, compact navigation reclaims the rail for the form. */
+@media (min-width: 960px) and (max-width: 1242px) {
+  .calculator-layout { grid-template-columns: 220px minmax(0, 1fr); }
+  .calculator-main {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    grid-template-rows: minmax(0, 1fr);
+    grid-auto-rows: auto;
+    align-content: stretch;
+    padding: 4px 8px 24px 12px;
+    overflow: hidden;
+  }
+  .calculator-attacks-zone {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: stretch;
+    order: initial;
+    width: auto;
+    height: auto;
+    padding: 0 24px var(--calculator-floating-clearance) 0;
+    border: 0;
+    scroll-padding-bottom: var(--calculator-floating-clearance);
+  }
+  .calculator-results-zone {
+    display: block;
+    grid-column: 2;
+    grid-row: 1;
+    min-height: 0;
+    overflow: hidden auto;
+    padding-bottom: var(--calculator-floating-clearance);
+    scroll-padding-bottom: var(--calculator-floating-clearance);
+  }
+  .calculator-results-zone > .calculator-results:not(.calculator-results--loading) { display: grid; }
+  .calculator-results-zone .calculator-result-summary,
+  .calculator-results-zone .calculator-intermediate-results,
+  .calculator-results-zone .calculator-health-chart,
+  .calculator-results-zone .calculator-fight-ending-health { order: initial; margin-inline: 0; width: 100%; }
+  .calculator-results-zone .calculator-calculation-status { order: initial; }
+}
+@media (min-width: 960px) and (max-width: 1179px) {
+  .calculator-layout { grid-template-columns: minmax(0, 1fr); }
+  .calculator-main { grid-column: 1; grid-template-rows: 42px minmax(0, 1fr); padding-top: 0; }
+  .calculator-main > .calculator-compact-toolbar { grid-column: 1 / -1; grid-row: 1; }
+  .calculator-attacks-zone, .calculator-results-zone { grid-row: 2; }
+}
+
+/* Compact stacked flow has one page scroller, centered independently of its
+   hidden scrollbar. Menus retain their own visible internal scrollbars. */
+@media (max-width: 959px) {
+  /* Unlike overflow:hidden, clip cannot be programmatically scrolled by
+     focus/scrollIntoView and displace the sticky top row out of the window. */
+  .calculator-workspace { overflow: clip; }
+  .calculator-main {
+    padding: 0 0 24px;
+    overflow: hidden auto;
+    scrollbar-width: none;
+    scrollbar-gutter: auto;
+    scroll-padding-top: 50px;
+    scroll-padding-bottom: 12px;
+  }
+  .calculator-main::-webkit-scrollbar { display: none; width: 0; height: 0; }
+  .calculator-attacks-zone {
+    width: 100%;
+    padding: 0;
+    border: 0;
+    overflow: visible;
+    scrollbar-gutter: auto;
+    scroll-padding-bottom: 0;
+  }
+  /* The summary and its separator stay together below the compact toolbar. */
+  .calculator-main .calculator-result-summary {
+    position: sticky;
+    top: 42px;
+    z-index: 60;
+    align-self: start;
+    background: var(--c89);
+  }
+  .calculator-main .calculator-result-summary::after {
+    content: '';
+    display: block;
+    grid-column: 1 / -1;
+    height: 1px;
+    margin-top: calc(12px - var(--calculator-result-item-gap));
+    background: var(--row-rule);
+    pointer-events: none;
+  }
+  .calculator-main .calculator-result-summary--fight::after { margin-top: 12px; }
+  .calculator-main:has(.calculator-result-summary) { scroll-padding-top: 167px; }
+  .calculator-main:has(.calculator-result-summary) .calculator-attacks-zone { padding-top: 12px; }
+  .calculator-form-stack { width: min(100%, 638.4px); }
+  .calculator-result-summary,
+  .calculator-intermediate-results,
+  .calculator-results > .calculator-health-chart,
+  .calculator-fight-ending-health,
+  .calculator-results--loading { margin-inline: 0; width: 100%; }
+}
+
+/* Dynamic browser chrome changes the visible height on touch devices. Keep
+   the document itself from becoming a second scrolling surface. */
+@media (max-width: 959px) and (pointer: coarse) {
+  html:has(.calculator-workspace), body:has(.calculator-workspace), body:has(.calculator-workspace) #root {
+    height: 100dvh;
+    min-height: 0;
+    overflow: hidden;
+    overscroll-behavior-y: none;
+  }
+  .calculator-workspace { height: 100dvh; }
+  .calculator-main { overscroll-behavior-y: contain; }
+  /* Reserve scrollable space for downward-opening menus near the page end. */
+  .calculator-main:has(.calculator-reroll-field .calculator-reroll-menu) { padding-bottom: 320px; }
+}
+
+@media (min-width: 460px) and (max-width: 631px) {
+  .calculator-main:has(.calculator-result-summary--shoot) { scroll-padding-top: 125px; }
+}
+@media (max-width: 358px) {
+  .calculator-main:has(.calculator-result-summary--fight) { scroll-padding-top: 271px; }
+}
+
+/* Allow the edge-centered stat symbols to extend past the aligned input
+   borders without clipping. Equal padding preserves all content alignment. */
+@media (max-width: 459px) {
+  .calculator-main { margin-inline: -9px; padding-inline: 9px; }
+  /* Mask scrolled edge symbols in the extra scroller gutter as well. */
+  .calculator-main .calculator-result-summary,
+  .calculator-main > .calculator-compact-toolbar { box-shadow: -9px 0 0 var(--c89), 9px 0 0 var(--c89); }
+}

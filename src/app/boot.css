@@ -1,0 +1,9 @@
+@import url('./base.css');
+.app-shell { width: 100%; max-width: none; padding: 0 var(--page-gutter); margin: 0 auto; }
+.app-boot-shell { min-height: 100vh; }
+.app-boot-shell .dashboard { min-height: 100vh; }
+.boot-history-rows { display: grid; gap: 1px; padding-top: 12px; }
+.boot-history-rows span { display: block; height: 33px; border-bottom: 1px solid var(--row-rule); background: linear-gradient(90deg, var(--c25), var(--c26)); }
+.calculator-boot-shell { min-height: 100vh; }
+.calculator-boot-shell .calculator-main { display: block; }
+

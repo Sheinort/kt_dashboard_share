@@ -1,0 +1,43 @@
+{
+  "format": "kill-team-history-dataset-v1",
+  "createdAt": "2026-12-21T21:08:26.912Z",
+  "status": "validated",
+  "matchCount": 34,
+  "nonemptyNotesRemoved": 11,
+  "notesRemaining": 0,
+  "sourceAuditNoteFieldsCleared": 0,
+  "retainedData": "Every non-note match field, lookup, alias, seed batch and remaining source-audit field; IDs and timestamps unchanged.",
+  "excludedData": "Calculator workspaces, pins, recents, profiles, recovery archives, shared settings, options files, browser caches, screenshots, backups and live SQLite files.",
+  "schemaPreserved": true,
+  "schemaSha256": "637c2e99aa38a1928cfb54b4a1b1170ad633a2502247e567a9b2dffc5426c854",
+  "migrationLedgerPreserved": true,
+  "migrationChecksumsVerified": 9,
+  "consistentReadTransaction": true,
+  "sourceOpenedReadOnly": true,
+  "productionProfileHashesUnchanged": true,
+  "sqliteIntegrityCheck": "ok",
+  "foreignKeyViolations": 0,
+  "nonNoteMatchFieldsUnchanged": true,
+  "completeOriginalNoteStringsAbsentFromRetainedData": true,
+  "originalNoteBytesAbsentFromFreshRestoredDatabase": true,
+  "tableCounts": {
+    "app_metadata": 1,
+    "lookup_values": 77,
+    "lookup_aliases": 14,
+    "matches": 34,
+    "seed_batches": 1,
+    "match_sources": 11,
+    "_sqlx_migrations": 9
+  },
+  "files": {
+    "match-history.sql": {
+      "bytes": 51927,
+      "sha256": "e6b87a34f3dbe22367e697c5f71b5fa86f9d5a5bf6dcdb8aee21cfae217380b9"
+    },
+    "match-history.json": {
+      "bytes": 47225,
+      "sha256": "9388bb33109109850cabee761be6684213a9e387a61fa011000d1d38b50e5914"
+    }
+  },
+  "caveat": "Only match Notes were redacted. Opponent names, dates, scores, IDs, timestamps and provenance remain. Database validation does not establish desktop runtime behavior."
+}

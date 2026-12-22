@@ -1,0 +1,1399 @@
+{
+  "format": "kill-team-match-history-sanitized-v1",
+  "notesPolicy": "Every matches.notes value is empty. Recognized note fields in source audit are empty. All other match columns are unchanged.",
+  "tables": {
+    "lookup_values": [
+      {
+        "id": "critOp",
+        "kind": "primary",
+        "name": "Crit Op",
+        "name_key": "crit op",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "critOp-data",
+        "kind": "critOp",
+        "name": "Data",
+        "name_key": "data",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "critOp-download",
+        "kind": "critOp",
+        "name": "Download",
+        "name_key": "download",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "critOp-energy-cells",
+        "kind": "critOp",
+        "name": "Energy Cells",
+        "name_key": "energy cells",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "critOp-loot",
+        "kind": "critOp",
+        "name": "Loot",
+        "name_key": "loot",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "critOp-orb",
+        "kind": "critOp",
+        "name": "Orb",
+        "name_key": "orb",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "critOp-reboot",
+        "kind": "critOp",
+        "name": "Reboot",
+        "name_key": "reboot",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "critOp-secure",
+        "kind": "critOp",
+        "name": "Secure",
+        "name_key": "secure",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "critOp-stake-claim",
+        "kind": "critOp",
+        "name": "Stake Claim",
+        "name_key": "stake claim",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "critOp-transmission",
+        "kind": "critOp",
+        "name": "Transmission",
+        "name_key": "transmission",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "killOp",
+        "kind": "primary",
+        "name": "Kill Op",
+        "name_key": "kill op",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "map-itd",
+        "kind": "map",
+        "name": "ITD",
+        "name_key": "itd",
+        "active": 1,
+        "is_official": 0
+      },
+      {
+        "id": "map-octarius",
+        "kind": "map",
+        "name": "Octarius",
+        "name_key": "octarius",
+        "active": 1,
+        "is_official": 0
+      },
+      {
+        "id": "map-tomb-world",
+        "kind": "map",
+        "name": "Tomb World",
+        "name_key": "tomb world",
+        "active": 1,
+        "is_official": 0
+      },
+      {
+        "id": "map-volkus",
+        "kind": "map",
+        "name": "Volkus",
+        "name_key": "volkus",
+        "active": 1,
+        "is_official": 0
+      },
+      {
+        "id": "map-wtc",
+        "kind": "map",
+        "name": "WTC",
+        "name_key": "wtc",
+        "active": 1,
+        "is_official": 0
+      },
+      {
+        "id": "map-wtc-itd",
+        "kind": "map",
+        "name": "WTC ITD",
+        "name_key": "wtc itd",
+        "active": 1,
+        "is_official": 0
+      },
+      {
+        "id": "tacOp",
+        "kind": "primary",
+        "name": "Tac Op",
+        "name_key": "tac op",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "tacOp-dominate",
+        "kind": "tacOp",
+        "name": "Dominate",
+        "name_key": "dominate",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "tacOp-envoy",
+        "kind": "tacOp",
+        "name": "Envoy",
+        "name_key": "envoy",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "tacOp-flank",
+        "kind": "tacOp",
+        "name": "Flank",
+        "name_key": "flank",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "tacOp-martyrs",
+        "kind": "tacOp",
+        "name": "Martyrs",
+        "name_key": "martyrs",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "tacOp-plant-banner",
+        "kind": "tacOp",
+        "name": "Plant Banner",
+        "name_key": "plant banner",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "tacOp-plant-devices",
+        "kind": "tacOp",
+        "name": "Plant Devices",
+        "name_key": "plant devices",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "tacOp-retrieval",
+        "kind": "tacOp",
+        "name": "Retrieval",
+        "name_key": "retrieval",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "tacOp-rout",
+        "kind": "tacOp",
+        "name": "Rout",
+        "name_key": "rout",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "tacOp-scout-enemy-movement",
+        "kind": "tacOp",
+        "name": "Scout Enemy Movement",
+        "name_key": "scout enemy movement",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "tacOp-steal-intelligence",
+        "kind": "tacOp",
+        "name": "Steal Intelligence",
+        "name_key": "steal intelligence",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "tacOp-surveillance",
+        "kind": "tacOp",
+        "name": "Surveillance",
+        "name_key": "surveillance",
+        "active": 0,
+        "is_official": 1
+      },
+      {
+        "id": "tacOp-sweep-clear",
+        "kind": "tacOp",
+        "name": "Sweep & Clear",
+        "name_key": "sweep & clear",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "tacOp-track-enemy-movement",
+        "kind": "tacOp",
+        "name": "Track Enemy Movement",
+        "name_key": "track enemy movement",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-angels-of-death",
+        "kind": "team",
+        "name": "Angels of Death",
+        "name_key": "angels of death",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-battleclade",
+        "kind": "team",
+        "name": "Battleclade",
+        "name_key": "battleclade",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-blades-of-khaine",
+        "kind": "team",
+        "name": "Blades of Khaine",
+        "name_key": "blades of khaine",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-blooded",
+        "kind": "team",
+        "name": "Blooded",
+        "name_key": "blooded",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-brood-brothers",
+        "kind": "team",
+        "name": "Brood Brothers",
+        "name_key": "brood brothers",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-celestian-insidiants",
+        "kind": "team",
+        "name": "Celestian Insidiants",
+        "name_key": "celestian insidiants",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-chaos-cult",
+        "kind": "team",
+        "name": "Chaos Cult",
+        "name_key": "chaos cult",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-corsair-voidscarred",
+        "kind": "team",
+        "name": "Corsair Voidscarred",
+        "name_key": "corsair voidscarred",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-death-korps",
+        "kind": "team",
+        "name": "Death Korps",
+        "name_key": "death korps",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-deathwatch",
+        "kind": "team",
+        "name": "Deathwatch",
+        "name_key": "deathwatch",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-elucidian-starstriders",
+        "kind": "team",
+        "name": "Elucidian Starstriders",
+        "name_key": "elucidian starstriders",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-exaction-squad",
+        "kind": "team",
+        "name": "Exaction Squad",
+        "name_key": "exaction squad",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-exodite-dragon-masters",
+        "kind": "team",
+        "name": "Exodite Dragon Masters",
+        "name_key": "exodite dragon masters",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-farstalker-kinband",
+        "kind": "team",
+        "name": "Farstalker Kinband",
+        "name_key": "farstalker kinband",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-fellgor-ravagers",
+        "kind": "team",
+        "name": "Fellgor Ravagers",
+        "name_key": "fellgor ravagers",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-gellerpox-infected",
+        "kind": "team",
+        "name": "Gellerpox Infected",
+        "name_key": "gellerpox infected",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-goremongers",
+        "kind": "team",
+        "name": "Goremongers",
+        "name_key": "goremongers",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-hand-of-the-archon",
+        "kind": "team",
+        "name": "Hand of the Archon",
+        "name_key": "hand of the archon",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-hearthkyn-salvagers",
+        "kind": "team",
+        "name": "Hearthkyn Salvagers",
+        "name_key": "hearthkyn salvagers",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-hernkyn-yaegirs",
+        "kind": "team",
+        "name": "Hernkyn Yaegirs",
+        "name_key": "hernkyn yaegirs",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-hierotek-circle",
+        "kind": "team",
+        "name": "Hierotek Circle",
+        "name_key": "hierotek circle",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-hunter-clade",
+        "kind": "team",
+        "name": "Hunter Clade",
+        "name_key": "hunter clade",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-imperial-navy-breachers",
+        "kind": "team",
+        "name": "Imperial Navy Breachers",
+        "name_key": "imperial navy breachers",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-inquisitorial-agents",
+        "kind": "team",
+        "name": "Inquisitorial Agents",
+        "name_key": "inquisitorial agents",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-kasrkin",
+        "kind": "team",
+        "name": "Kasrkin",
+        "name_key": "kasrkin",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-kommandos",
+        "kind": "team",
+        "name": "Kommandos",
+        "name_key": "kommandos",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-legionaries",
+        "kind": "team",
+        "name": "Legionaries",
+        "name_key": "legionaries",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-mandrakes",
+        "kind": "team",
+        "name": "Mandrakes",
+        "name_key": "mandrakes",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-nemesis-claw",
+        "kind": "team",
+        "name": "Nemesis Claw",
+        "name_key": "nemesis claw",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-novitiates",
+        "kind": "team",
+        "name": "Novitiates",
+        "name_key": "novitiates",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-pathfinders",
+        "kind": "team",
+        "name": "Pathfinders",
+        "name_key": "pathfinders",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-phobos-strike-team",
+        "kind": "team",
+        "name": "Phobos Strike Team",
+        "name_key": "phobos strike team",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-plague-marines",
+        "kind": "team",
+        "name": "Plague Marines",
+        "name_key": "plague marines",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-ratlings",
+        "kind": "team",
+        "name": "Ratlings",
+        "name_key": "ratlings",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-raveners",
+        "kind": "team",
+        "name": "Raveners",
+        "name_key": "raveners",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-sanctifiers",
+        "kind": "team",
+        "name": "Sanctifiers",
+        "name_key": "sanctifiers",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-scout-squad",
+        "kind": "team",
+        "name": "Scout Squad",
+        "name_key": "scout squad",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-spectre-squad",
+        "kind": "team",
+        "name": "Spectre Squad",
+        "name_key": "spectre squad",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-tempestus-aquilons",
+        "kind": "team",
+        "name": "Tempestus Aquilons",
+        "name_key": "tempestus aquilons",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-vespid-stingwings",
+        "kind": "team",
+        "name": "Vespid Stingwings",
+        "name_key": "vespid stingwings",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-void-dancer-troupe",
+        "kind": "team",
+        "name": "Void-Dancer Troupe",
+        "name_key": "void-dancer troupe",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-warpcoven",
+        "kind": "team",
+        "name": "Warpcoven",
+        "name_key": "warpcoven",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-wolf-scouts",
+        "kind": "team",
+        "name": "Wolf Scouts",
+        "name_key": "wolf scouts",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-wrecka-krew",
+        "kind": "team",
+        "name": "Wrecka Krew",
+        "name_key": "wrecka krew",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-wyrmblade",
+        "kind": "team",
+        "name": "Wyrmblade",
+        "name_key": "wyrmblade",
+        "active": 1,
+        "is_official": 1
+      },
+      {
+        "id": "team-xv26-stealth-battlesuits",
+        "kind": "team",
+        "name": "XV26 Stealth Battlesuits",
+        "name_key": "xv26 stealth battlesuits",
+        "active": 1,
+        "is_official": 1
+      }
+    ],
+    "lookup_aliases": [
+      {
+        "kind": "critOp",
+        "source_name": "Transmition",
+        "alias_key": "transmition",
+        "canonical_id": "critOp-transmission"
+      },
+      {
+        "kind": "map",
+        "source_name": "Volkuz",
+        "alias_key": "volkuz",
+        "canonical_id": "map-volkus"
+      },
+      {
+        "kind": "tacOp",
+        "source_name": "Banner",
+        "alias_key": "banner",
+        "canonical_id": "tacOp-plant-banner"
+      },
+      {
+        "kind": "tacOp",
+        "source_name": "Mortyras",
+        "alias_key": "mortyras",
+        "canonical_id": "tacOp-martyrs"
+      },
+      {
+        "kind": "tacOp",
+        "source_name": "Retrival",
+        "alias_key": "retrival",
+        "canonical_id": "tacOp-retrieval"
+      },
+      {
+        "kind": "tacOp",
+        "source_name": "Scout Enemy Movements",
+        "alias_key": "scout enemy movements",
+        "canonical_id": "tacOp-scout-enemy-movement"
+      },
+      {
+        "kind": "tacOp",
+        "source_name": "Steal Inteligence",
+        "alias_key": "steal inteligence",
+        "canonical_id": "tacOp-steal-intelligence"
+      },
+      {
+        "kind": "tacOp",
+        "source_name": "Sweep&Clear",
+        "alias_key": "sweep&clear",
+        "canonical_id": "tacOp-sweep-clear"
+      },
+      {
+        "kind": "team",
+        "source_name": "Exodites",
+        "alias_key": "exodites",
+        "canonical_id": "team-exodite-dragon-masters"
+      },
+      {
+        "kind": "team",
+        "source_name": "Hernkyn Yaegris",
+        "alias_key": "hernkyn yaegris",
+        "canonical_id": "team-hernkyn-yaegirs"
+      },
+      {
+        "kind": "team",
+        "source_name": "Incidiants",
+        "alias_key": "incidiants",
+        "canonical_id": "team-celestian-insidiants"
+      },
+      {
+        "kind": "team",
+        "source_name": "Ravenerers",
+        "alias_key": "ravenerers",
+        "canonical_id": "team-raveners"
+      },
+      {
+        "kind": "team",
+        "source_name": "Spect Squad",
+        "alias_key": "spect squad",
+        "canonical_id": "team-spectre-squad"
+      },
+      {
+        "kind": "team",
+        "source_name": "XV26 Stealth BattleSuits",
+        "alias_key": "xv26 stealth battlesuits",
+        "canonical_id": "team-xv26-stealth-battlesuits"
+      }
+    ],
+    "matches": [
+      {
+        "id": "04fa59de-4cc0-4f6a-88bd-4232cafc4556",
+        "match_date": "2026-09-15",
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-wyrmblade",
+        "opponent_name": "Kandeed",
+        "map_id": "map-tomb-world",
+        "opponent_score": 4,
+        "crit_op_id": "critOp-download",
+        "crit_op_score": 5,
+        "tac_op_id": "tacOp-plant-banner",
+        "tac_op_score": 6,
+        "kill_op_score": 5,
+        "primary_category": "killOp",
+        "notes": "",
+        "created_at": "2026-09-15T22:17:28.248Z",
+        "updated_at": "2026-09-15T22:17:28.248Z"
+      },
+      {
+        "id": "067d5748-a163-406c-95b2-536cba697ef1",
+        "match_date": "2026-10-24",
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-chaos-cult",
+        "opponent_name": "Himer",
+        "map_id": "map-wtc",
+        "opponent_score": 4,
+        "crit_op_id": "critOp-secure",
+        "crit_op_score": 6,
+        "tac_op_id": "tacOp-dominate",
+        "tac_op_score": 5,
+        "kill_op_score": 5,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-10-24T16:53:27.544Z",
+        "updated_at": "2026-10-24T16:53:27.544Z"
+      },
+      {
+        "id": "1664559b-b5bd-4940-ab38-d7c545ec3bbe",
+        "match_date": "2026-10-18",
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-sanctifiers",
+        "opponent_name": "greeneggsnsam",
+        "map_id": "map-volkus",
+        "opponent_score": 10,
+        "crit_op_id": "critOp-secure",
+        "crit_op_score": 5,
+        "tac_op_id": "tacOp-plant-banner",
+        "tac_op_score": 6,
+        "kill_op_score": 5,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-10-19T21:53:34.699Z",
+        "updated_at": "2026-10-19T21:53:34.699Z"
+      },
+      {
+        "id": "184819fb-0eff-4aaf-98ff-9b5c46fa1a7a",
+        "match_date": "2026-10-02",
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-fellgor-ravagers",
+        "opponent_name": "Mortivor",
+        "map_id": "map-volkus",
+        "opponent_score": 11,
+        "crit_op_id": "critOp-secure",
+        "crit_op_score": 5,
+        "tac_op_id": "tacOp-envoy",
+        "tac_op_score": 4,
+        "kill_op_score": 4,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-10-06T18:01:46.401Z",
+        "updated_at": "2026-10-06T18:01:46.401Z"
+      },
+      {
+        "id": "1f19d973-ddc8-4022-bcdb-61dec1509c3b",
+        "match_date": "2026-09-20",
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-plague-marines",
+        "opponent_name": "Vermilion",
+        "map_id": "map-volkus",
+        "opponent_score": 12,
+        "crit_op_id": "critOp-stake-claim",
+        "crit_op_score": 4,
+        "tac_op_id": "tacOp-martyrs",
+        "tac_op_score": 4,
+        "kill_op_score": 2,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-09-20T15:23:40.722Z",
+        "updated_at": "2026-09-20T15:23:40.722Z"
+      },
+      {
+        "id": "2a601f98-6205-4130-a32c-d6b240226738",
+        "match_date": "2026-09-14",
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-angels-of-death",
+        "opponent_name": "DMC",
+        "map_id": "map-tomb-world",
+        "opponent_score": 9,
+        "crit_op_id": "critOp-reboot",
+        "crit_op_score": 6,
+        "tac_op_id": "tacOp-martyrs",
+        "tac_op_score": 6,
+        "kill_op_score": 4,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-09-14T19:17:45.297Z",
+        "updated_at": "2026-09-14T19:17:45.297Z"
+      },
+      {
+        "id": "2f7f41e1-fde9-41b6-8397-9729eb235ebf",
+        "match_date": "2026-11-03",
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-scout-squad",
+        "opponent_name": "ReiFosa",
+        "map_id": "map-volkus",
+        "opponent_score": 5,
+        "crit_op_id": "critOp-stake-claim",
+        "crit_op_score": 6,
+        "tac_op_id": "tacOp-envoy",
+        "tac_op_score": 6,
+        "kill_op_score": 5,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-11-03T19:55:49.065Z",
+        "updated_at": "2026-11-03T19:55:49.065Z"
+      },
+      {
+        "id": "41532f37-b2ee-4d27-abfe-de3d42af74be",
+        "match_date": "2026-09-19",
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-deathwatch",
+        "opponent_name": "Roght",
+        "map_id": "map-volkus",
+        "opponent_score": 4,
+        "crit_op_id": "critOp-stake-claim",
+        "crit_op_score": 4,
+        "tac_op_id": "tacOp-martyrs",
+        "tac_op_score": 6,
+        "kill_op_score": 6,
+        "primary_category": "killOp",
+        "notes": "",
+        "created_at": "2026-09-19T16:21:46.310Z",
+        "updated_at": "2026-09-19T16:21:46.310Z"
+      },
+      {
+        "id": "502bcec6-a701-4885-bbd6-cb2d3d427495",
+        "match_date": "2026-09-13",
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-spectre-squad",
+        "opponent_name": "Tomas",
+        "map_id": "map-wtc-itd",
+        "opponent_score": 9,
+        "crit_op_id": "critOp-reboot",
+        "crit_op_score": 5,
+        "tac_op_id": "tacOp-martyrs",
+        "tac_op_score": 4,
+        "kill_op_score": 4,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-09-14T03:34:18.163Z",
+        "updated_at": "2026-09-14T03:34:18.163Z"
+      },
+      {
+        "id": "601e8d4b-e2aa-4c1e-a231-a3f4254cabcb",
+        "match_date": "2026-09-12",
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-exodite-dragon-masters",
+        "opponent_name": "Kandeed",
+        "map_id": "map-volkus",
+        "opponent_score": 18,
+        "crit_op_id": "critOp-transmission",
+        "crit_op_score": 3,
+        "tac_op_id": "tacOp-martyrs",
+        "tac_op_score": 6,
+        "kill_op_score": 4,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-09-12T23:10:07.996Z",
+        "updated_at": "2026-09-12T23:10:07.996Z"
+      },
+      {
+        "id": "807a7a0e-2b2c-461b-a267-b16c8ef08f1a",
+        "match_date": "2026-10-10",
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-corsair-voidscarred",
+        "opponent_name": "PRORABO",
+        "map_id": "map-wtc",
+        "opponent_score": 9,
+        "crit_op_id": "critOp-secure",
+        "crit_op_score": 5,
+        "tac_op_id": "tacOp-martyrs",
+        "tac_op_score": 2,
+        "kill_op_score": 5,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-10-19T22:00:02.093Z",
+        "updated_at": "2026-10-19T22:00:02.093Z"
+      },
+      {
+        "id": "8c7cabf8-ca8b-4254-b310-97f8901e49fc",
+        "match_date": "2026-09-11",
+        "your_team_id": "team-hernkyn-yaegirs",
+        "opponent_team_id": "team-vespid-stingwings",
+        "opponent_name": "DHK",
+        "map_id": "map-volkus",
+        "opponent_score": 18,
+        "crit_op_id": "critOp-transmission",
+        "crit_op_score": 1,
+        "tac_op_id": "tacOp-plant-devices",
+        "tac_op_score": 4,
+        "kill_op_score": 4,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-09-12T15:33:44.556Z",
+        "updated_at": "2026-09-12T15:33:44.556Z"
+      },
+      {
+        "id": "9a3310be-aaa1-41f7-9850-2d30eb1eab46",
+        "match_date": "2026-10-30",
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-hearthkyn-salvagers",
+        "opponent_name": "AlAzif",
+        "map_id": "map-volkus",
+        "opponent_score": 6,
+        "crit_op_id": "critOp-stake-claim",
+        "crit_op_score": 4,
+        "tac_op_id": "tacOp-martyrs",
+        "tac_op_score": 4,
+        "kill_op_score": 5,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-10-30T22:28:03.035Z",
+        "updated_at": "2026-10-30T22:28:03.035Z"
+      },
+      {
+        "id": "a74e9659-9ea8-4017-9aab-24a64b2ff380",
+        "match_date": "2026-10-21",
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-ratlings",
+        "opponent_name": "CyberBlaze",
+        "map_id": "map-tomb-world",
+        "opponent_score": 13,
+        "crit_op_id": "critOp-orb",
+        "crit_op_score": 4,
+        "tac_op_id": "tacOp-dominate",
+        "tac_op_score": 4,
+        "kill_op_score": 3,
+        "primary_category": "killOp",
+        "notes": "",
+        "created_at": "2026-10-22T02:21:23.125Z",
+        "updated_at": "2026-10-22T02:21:23.125Z"
+      },
+      {
+        "id": "ad462d73-2fa0-4cd6-9288-88a64b7097dd",
+        "match_date": "2026-10-08",
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-corsair-voidscarred",
+        "opponent_name": "Александр Гладков",
+        "map_id": "map-octarius",
+        "opponent_score": 12,
+        "crit_op_id": "critOp-secure",
+        "crit_op_score": 4,
+        "tac_op_id": "tacOp-martyrs",
+        "tac_op_score": 6,
+        "kill_op_score": 4,
+        "primary_category": "critOp",
+        "notes": "",
+        "created_at": "2026-10-08T19:37:44.438Z",
+        "updated_at": "2026-10-08T19:37:44.438Z"
+      },
+      {
+        "id": "aef8affe-bfbb-4b9f-8297-aa25b6176a36",
+        "match_date": "2026-10-01",
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-elucidian-starstriders",
+        "opponent_name": "Zlukva",
+        "map_id": "map-volkus",
+        "opponent_score": 7,
+        "crit_op_id": "critOp-reboot",
+        "crit_op_score": 3,
+        "tac_op_id": "tacOp-martyrs",
+        "tac_op_score": 2,
+        "kill_op_score": 3,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-10-06T18:00:24.189Z",
+        "updated_at": "2026-10-06T18:00:24.189Z"
+      },
+      {
+        "id": "b0d57d87-8532-49cf-86a1-1b21c2387b5b",
+        "match_date": "2026-10-29",
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-celestian-insidiants",
+        "opponent_name": null,
+        "map_id": "map-volkus",
+        "opponent_score": 14,
+        "crit_op_id": "critOp-download",
+        "crit_op_score": 0,
+        "tac_op_id": "tacOp-envoy",
+        "tac_op_score": 6,
+        "kill_op_score": 3,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-10-30T22:29:24.172Z",
+        "updated_at": "2026-10-30T22:29:24.172Z"
+      },
+      {
+        "id": "db73c112-97df-4b05-82f2-33e5b8beb93d",
+        "match_date": "2026-09-13",
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-deathwatch",
+        "opponent_name": null,
+        "map_id": "map-wtc",
+        "opponent_score": 11,
+        "crit_op_id": "critOp-energy-cells",
+        "crit_op_score": 5,
+        "tac_op_id": "tacOp-martyrs",
+        "tac_op_score": 2,
+        "kill_op_score": 2,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-09-14T03:46:52.136Z",
+        "updated_at": "2026-09-14T03:46:52.136Z"
+      },
+      {
+        "id": "e1d56ead-47c5-4bea-9245-0116cf4acb5b",
+        "match_date": "2026-10-07",
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-wrecka-krew",
+        "opponent_name": "Garryguwop",
+        "map_id": "map-tomb-world",
+        "opponent_score": 14,
+        "crit_op_id": "critOp-data",
+        "crit_op_score": 6,
+        "tac_op_id": "tacOp-plant-banner",
+        "tac_op_score": 6,
+        "kill_op_score": 4,
+        "primary_category": "critOp",
+        "notes": "",
+        "created_at": "2026-10-08T02:40:05.004Z",
+        "updated_at": "2026-10-08T03:27:34.014Z"
+      },
+      {
+        "id": "e722d1a4-d2ea-45a3-a1c5-4f89e4f4f701",
+        "match_date": "2026-09-12",
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-tempestus-aquilons",
+        "opponent_name": null,
+        "map_id": "map-wtc-itd",
+        "opponent_score": 4,
+        "crit_op_id": "critOp-secure",
+        "crit_op_score": 6,
+        "tac_op_id": "tacOp-martyrs",
+        "tac_op_score": 2,
+        "kill_op_score": 6,
+        "primary_category": "killOp",
+        "notes": "",
+        "created_at": "2026-09-12T19:12:00.439Z",
+        "updated_at": "2026-09-12T19:12:00.439Z"
+      },
+      {
+        "id": "eaefe091-c231-4357-8ac5-32687700c986",
+        "match_date": "2026-10-25",
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-chaos-cult",
+        "opponent_name": "Dopio",
+        "map_id": "map-wtc",
+        "opponent_score": 17,
+        "crit_op_id": "critOp-secure",
+        "crit_op_score": 4,
+        "tac_op_id": "tacOp-plant-banner",
+        "tac_op_score": 4,
+        "kill_op_score": 3,
+        "primary_category": "killOp",
+        "notes": "",
+        "created_at": "2026-10-25T22:15:22.977Z",
+        "updated_at": "2026-10-25T22:15:22.977Z"
+      },
+      {
+        "id": "fb2c583d-5b12-4201-91d9-f327a2b240db",
+        "match_date": "2026-11-23",
+        "your_team_id": "team-xv26-stealth-battlesuits",
+        "opponent_team_id": "team-corsair-voidscarred",
+        "opponent_name": "PRORABO",
+        "map_id": "map-tomb-world",
+        "opponent_score": 19,
+        "crit_op_id": "critOp-transmission",
+        "crit_op_score": 1,
+        "tac_op_id": "tacOp-steal-intelligence",
+        "tac_op_score": 1,
+        "kill_op_score": 2,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-11-23T19:56:36.234Z",
+        "updated_at": "2026-11-23T19:56:36.234Z"
+      },
+      {
+        "id": "ffcdc83e-05e6-4560-b710-eb2d2603a4bd",
+        "match_date": "2026-11-23",
+        "your_team_id": "team-xv26-stealth-battlesuits",
+        "opponent_team_id": "team-death-korps",
+        "opponent_name": "Antizersky",
+        "map_id": "map-tomb-world",
+        "opponent_score": 11,
+        "crit_op_id": "critOp-reboot",
+        "crit_op_score": 3,
+        "tac_op_id": "tacOp-steal-intelligence",
+        "tac_op_score": 5,
+        "kill_op_score": 4,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-11-23T19:58:35.147Z",
+        "updated_at": "2026-11-23T19:58:35.147Z"
+      },
+      {
+        "id": "workbook-v1-row-10",
+        "match_date": null,
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-plague-marines",
+        "opponent_name": null,
+        "map_id": "map-tomb-world",
+        "opponent_score": 13,
+        "crit_op_id": "critOp-download",
+        "crit_op_score": 6,
+        "tac_op_id": "tacOp-plant-banner",
+        "tac_op_score": 4,
+        "kill_op_score": 2,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-09-12T00:33:17.669Z",
+        "updated_at": "2026-09-12T05:00:23.071Z"
+      },
+      {
+        "id": "workbook-v1-row-11",
+        "match_date": null,
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-exodite-dragon-masters",
+        "opponent_name": null,
+        "map_id": "map-tomb-world",
+        "opponent_score": 9,
+        "crit_op_id": "critOp-transmission",
+        "crit_op_score": 4,
+        "tac_op_id": "tacOp-martyrs",
+        "tac_op_score": 6,
+        "kill_op_score": 4,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-09-12T00:33:17.669Z",
+        "updated_at": "2026-09-12T00:33:17.669Z"
+      },
+      {
+        "id": "workbook-v1-row-12",
+        "match_date": null,
+        "your_team_id": "team-xv26-stealth-battlesuits",
+        "opponent_team_id": "team-wyrmblade",
+        "opponent_name": null,
+        "map_id": "map-volkus",
+        "opponent_score": 16,
+        "crit_op_id": "critOp-loot",
+        "crit_op_score": 2,
+        "tac_op_id": "tacOp-steal-intelligence",
+        "tac_op_score": 5,
+        "kill_op_score": 3,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-09-12T00:33:17.669Z",
+        "updated_at": "2026-09-12T00:33:17.669Z"
+      },
+      {
+        "id": "workbook-v1-row-2",
+        "match_date": null,
+        "your_team_id": "team-xv26-stealth-battlesuits",
+        "opponent_team_id": "team-elucidian-starstriders",
+        "opponent_name": null,
+        "map_id": "map-tomb-world",
+        "opponent_score": 16,
+        "crit_op_id": "critOp-data",
+        "crit_op_score": 2,
+        "tac_op_id": "tacOp-steal-intelligence",
+        "tac_op_score": 6,
+        "kill_op_score": 2,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-09-12T00:33:17.668Z",
+        "updated_at": "2026-09-12T00:33:17.668Z"
+      },
+      {
+        "id": "workbook-v1-row-3",
+        "match_date": null,
+        "your_team_id": "team-xv26-stealth-battlesuits",
+        "opponent_team_id": "team-celestian-insidiants",
+        "opponent_name": null,
+        "map_id": "map-tomb-world",
+        "opponent_score": 9,
+        "crit_op_id": "critOp-reboot",
+        "crit_op_score": 5,
+        "tac_op_id": "tacOp-steal-intelligence",
+        "tac_op_score": 6,
+        "kill_op_score": 5,
+        "primary_category": "killOp",
+        "notes": "",
+        "created_at": "2026-09-12T00:33:17.668Z",
+        "updated_at": "2026-09-12T00:33:17.668Z"
+      },
+      {
+        "id": "workbook-v1-row-4",
+        "match_date": null,
+        "your_team_id": "team-xv26-stealth-battlesuits",
+        "opponent_team_id": "team-ratlings",
+        "opponent_name": null,
+        "map_id": "map-volkus",
+        "opponent_score": 15,
+        "crit_op_id": "critOp-secure",
+        "crit_op_score": 3,
+        "tac_op_id": "tacOp-steal-intelligence",
+        "tac_op_score": 4,
+        "kill_op_score": 3,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-09-12T00:33:17.668Z",
+        "updated_at": "2026-09-12T00:33:17.668Z"
+      },
+      {
+        "id": "workbook-v1-row-5",
+        "match_date": null,
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-pathfinders",
+        "opponent_name": null,
+        "map_id": "map-tomb-world",
+        "opponent_score": 15,
+        "crit_op_id": "critOp-download",
+        "crit_op_score": 4,
+        "tac_op_id": "tacOp-plant-banner",
+        "tac_op_score": 6,
+        "kill_op_score": 5,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-09-12T00:33:17.668Z",
+        "updated_at": "2026-09-12T00:33:17.668Z"
+      },
+      {
+        "id": "workbook-v1-row-6",
+        "match_date": null,
+        "your_team_id": "team-sanctifiers",
+        "opponent_team_id": "team-mandrakes",
+        "opponent_name": null,
+        "map_id": "map-wtc",
+        "opponent_score": 9,
+        "crit_op_id": "critOp-reboot",
+        "crit_op_score": 6,
+        "tac_op_id": "tacOp-martyrs",
+        "tac_op_score": 6,
+        "kill_op_score": 4,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-09-12T00:33:17.669Z",
+        "updated_at": "2026-09-12T00:33:17.669Z"
+      },
+      {
+        "id": "workbook-v1-row-7",
+        "match_date": null,
+        "your_team_id": "team-xv26-stealth-battlesuits",
+        "opponent_team_id": "team-scout-squad",
+        "opponent_name": null,
+        "map_id": "map-wtc",
+        "opponent_score": 10,
+        "crit_op_id": "critOp-secure",
+        "crit_op_score": 5,
+        "tac_op_id": "tacOp-steal-intelligence",
+        "tac_op_score": 6,
+        "kill_op_score": 4,
+        "primary_category": "tacOp",
+        "notes": "",
+        "created_at": "2026-09-12T00:33:17.669Z",
+        "updated_at": "2026-09-12T00:33:17.669Z"
+      },
+      {
+        "id": "workbook-v1-row-8",
+        "match_date": null,
+        "your_team_id": "team-pathfinders",
+        "opponent_team_id": "team-mandrakes",
+        "opponent_name": null,
+        "map_id": "map-volkus",
+        "opponent_score": 20,
+        "crit_op_id": "critOp-transmission",
+        "crit_op_score": 2,
+        "tac_op_id": "tacOp-steal-intelligence",
+        "tac_op_score": 1,
+        "kill_op_score": 3,
+        "primary_category": "killOp",
+        "notes": "",
+        "created_at": "2026-09-12T00:33:17.669Z",
+        "updated_at": "2026-09-12T00:33:17.669Z"
+      },
+      {
+        "id": "workbook-v1-row-9",
+        "match_date": null,
+        "your_team_id": "team-pathfinders",
+        "opponent_team_id": "team-celestian-insidiants",
+        "opponent_name": null,
+        "map_id": "map-volkus",
+        "opponent_score": 9,
+        "crit_op_id": "critOp-data",
+        "crit_op_score": 2,
+        "tac_op_id": "tacOp-steal-intelligence",
+        "tac_op_score": 5,
+        "kill_op_score": 5,
+        "primary_category": "killOp",
+        "notes": "",
+        "created_at": "2026-09-12T00:33:17.669Z",
+        "updated_at": "2026-09-12T00:33:17.669Z"
+      }
+    ],
+    "seed_batches": [
+      {
+        "id": "workbook-v1",
+        "source_label": "KillTeamS3 (1).xlsx",
+        "applied_at": "2026-09-12T00:33:17.662Z"
+      }
+    ],
+    "match_sources": [
+      {
+        "seed_batch_id": "workbook-v1",
+        "source_row": 2,
+        "match_id": "workbook-v1-row-2",
+        "original_values": "{\"cells\":{\"A2\":\"=IF(D2=\\\"\\\",\\\"\\\",IF(D2>E2, \\\"WIN\\\", IF(D2=E2, \\\"DRAW\\\", \\\"LOSS\\\")))\",\"B2\":\"XV26 Stealth BattleSuits\",\"C2\":\"Elucidian Starstriders\",\"D2\":\"=IF(B2<>\\\"\\\",G2+I2+J2+L2, \\\"\\\")\",\"E2\":16,\"F2\":\"Data\",\"G2\":2,\"H2\":\"Steal Inteligence\",\"I2\":6,\"J2\":2,\"K2\":\"Tac Op\",\"L2\":\"=IF(B2<>\\\"\\\",ROUNDUP(CHOOSE(MATCH(K2,Sheet2!$A$2:$A$4,0),G2,I2,J2)/2,0), \\\"\\\")\"},\"values\":[\"LOSS\",\"XV26 Stealth BattleSuits\",\"Elucidian Starstriders\",13,16,\"Data\",2,\"Steal Inteligence\",6,2,\"Tac Op\",3],\"suppliedMap\":\"Tomb World\",\"workbookSha256\":\"cff5f56e0d30e767772f1cce560587a8c2923da3052b67af657eabff0272f313\"}"
+      },
+      {
+        "seed_batch_id": "workbook-v1",
+        "source_row": 3,
+        "match_id": "workbook-v1-row-3",
+        "original_values": "{\"cells\":{\"A3\":\"=IF(D3=\\\"\\\",\\\"\\\",IF(D3>E3, \\\"WIN\\\", IF(D3=E3, \\\"DRAW\\\", \\\"LOSS\\\")))\",\"B3\":\"XV26 Stealth BattleSuits\",\"C3\":\"Incidiants\",\"D3\":\"=IF(B3<>\\\"\\\",G3+I3+J3+L3, \\\"\\\")\",\"E3\":9,\"F3\":\"Reboot\",\"G3\":5,\"H3\":\"Steal Inteligence\",\"I3\":6,\"J3\":5,\"K3\":\"Kill Op\",\"L3\":\"=IF(B3<>\\\"\\\",ROUNDUP(CHOOSE(MATCH(K3,Sheet2!$A$2:$A$4,0),G3,I3,J3)/2,0), \\\"\\\")\"},\"values\":[\"WIN\",\"XV26 Stealth BattleSuits\",\"Incidiants\",19,9,\"Reboot\",5,\"Steal Inteligence\",6,5,\"Kill Op\",3],\"suppliedMap\":\"Tomb World\",\"workbookSha256\":\"cff5f56e0d30e767772f1cce560587a8c2923da3052b67af657eabff0272f313\"}"
+      },
+      {
+        "seed_batch_id": "workbook-v1",
+        "source_row": 4,
+        "match_id": "workbook-v1-row-4",
+        "original_values": "{\"cells\":{\"A4\":\"=IF(D4=\\\"\\\",\\\"\\\",IF(D4>E4, \\\"WIN\\\", IF(D4=E4, \\\"DRAW\\\", \\\"LOSS\\\")))\",\"B4\":\"XV26 Stealth BattleSuits\",\"C4\":\"Ratlings\",\"D4\":\"=IF(B4<>\\\"\\\",G4+I4+J4+L4, \\\"\\\")\",\"E4\":15,\"F4\":\"Secure\",\"G4\":3,\"H4\":\"Steal Inteligence\",\"I4\":4,\"J4\":3,\"K4\":\"Tac Op\",\"L4\":\"=IF(B4<>\\\"\\\",ROUNDUP(CHOOSE(MATCH(K4,Sheet2!$A$2:$A$4,0),G4,I4,J4)/2,0), \\\"\\\")\"},\"values\":[\"LOSS\",\"XV26 Stealth BattleSuits\",\"Ratlings\",12,15,\"Secure\",3,\"Steal Inteligence\",4,3,\"Tac Op\",2],\"suppliedMap\":\"Volkus\",\"workbookSha256\":\"cff5f56e0d30e767772f1cce560587a8c2923da3052b67af657eabff0272f313\"}"
+      },
+      {
+        "seed_batch_id": "workbook-v1",
+        "source_row": 5,
+        "match_id": "workbook-v1-row-5",
+        "original_values": "{\"cells\":{\"A5\":\"=IF(D5=\\\"\\\",\\\"\\\",IF(D5>E5, \\\"WIN\\\", IF(D5=E5, \\\"DRAW\\\", \\\"LOSS\\\")))\",\"B5\":\"Sanctifiers\",\"C5\":\"Pathfinders\",\"D5\":\"=IF(B5<>\\\"\\\",G5+I5+J5+L5, \\\"\\\")\",\"E5\":15,\"F5\":\"Download\",\"G5\":4,\"H5\":\"Banner\",\"I5\":6,\"J5\":5,\"K5\":\"Tac Op\",\"L5\":\"=IF(B5<>\\\"\\\",ROUNDUP(CHOOSE(MATCH(K5,Sheet2!$A$2:$A$4,0),G5,I5,J5)/2,0), \\\"\\\")\"},\"values\":[\"WIN\",\"Sanctifiers\",\"Pathfinders\",18,15,\"Download\",4,\"Banner\",6,5,\"Tac Op\",3],\"suppliedMap\":\"Tomb World\",\"workbookSha256\":\"cff5f56e0d30e767772f1cce560587a8c2923da3052b67af657eabff0272f313\"}"
+      },
+      {
+        "seed_batch_id": "workbook-v1",
+        "source_row": 6,
+        "match_id": "workbook-v1-row-6",
+        "original_values": "{\"cells\":{\"A6\":\"=IF(D6=\\\"\\\",\\\"\\\",IF(D6>E6, \\\"WIN\\\", IF(D6=E6, \\\"DRAW\\\", \\\"LOSS\\\")))\",\"B6\":\"Sanctifiers\",\"C6\":\"Mandrakes\",\"D6\":\"=IF(B6<>\\\"\\\",G6+I6+J6+L6, \\\"\\\")\",\"E6\":9,\"F6\":\"Reboot\",\"G6\":6,\"H6\":\"Mortyras\",\"I6\":6,\"J6\":4,\"K6\":\"Tac Op\",\"L6\":\"=IF(B6<>\\\"\\\",ROUNDUP(CHOOSE(MATCH(K6,Sheet2!$A$2:$A$4,0),G6,I6,J6)/2,0), \\\"\\\")\"},\"values\":[\"WIN\",\"Sanctifiers\",\"Mandrakes\",19,9,\"Reboot\",6,\"Mortyras\",6,4,\"Tac Op\",3],\"suppliedMap\":\"WTC\",\"workbookSha256\":\"cff5f56e0d30e767772f1cce560587a8c2923da3052b67af657eabff0272f313\"}"
+      },
+      {
+        "seed_batch_id": "workbook-v1",
+        "source_row": 7,
+        "match_id": "workbook-v1-row-7",
+        "original_values": "{\"cells\":{\"A7\":\"=IF(D7=\\\"\\\",\\\"\\\",IF(D7>E7, \\\"WIN\\\", IF(D7=E7, \\\"DRAW\\\", \\\"LOSS\\\")))\",\"B7\":\"XV26 Stealth BattleSuits\",\"C7\":\"Scout Squad\",\"D7\":\"=IF(B7<>\\\"\\\",G7+I7+J7+L7, \\\"\\\")\",\"E7\":10,\"F7\":\"Secure\",\"G7\":5,\"H7\":\"Steal Inteligence\",\"I7\":6,\"J7\":4,\"K7\":\"Tac Op\",\"L7\":\"=IF(B7<>\\\"\\\",ROUNDUP(CHOOSE(MATCH(K7,Sheet2!$A$2:$A$4,0),G7,I7,J7)/2,0), \\\"\\\")\"},\"values\":[\"WIN\",\"XV26 Stealth BattleSuits\",\"Scout Squad\",18,10,\"Secure\",5,\"Steal Inteligence\",6,4,\"Tac Op\",3],\"suppliedMap\":\"WTC\",\"workbookSha256\":\"cff5f56e0d30e767772f1cce560587a8c2923da3052b67af657eabff0272f313\"}"
+      },
+      {
+        "seed_batch_id": "workbook-v1",
+        "source_row": 8,
+        "match_id": "workbook-v1-row-8",
+        "original_values": "{\"cells\":{\"A8\":\"=IF(D8=\\\"\\\",\\\"\\\",IF(D8>E8, \\\"WIN\\\", IF(D8=E8, \\\"DRAW\\\", \\\"LOSS\\\")))\",\"B8\":\"Pathfinders\",\"C8\":\"Mandrakes\",\"D8\":\"=IF(B8<>\\\"\\\",G8+I8+J8+L8, \\\"\\\")\",\"E8\":20,\"F8\":\"Transmition\",\"G8\":2,\"H8\":\"Steal Inteligence\",\"I8\":1,\"J8\":3,\"K8\":\"Kill Op\",\"L8\":\"=IF(B8<>\\\"\\\",ROUNDUP(CHOOSE(MATCH(K8,Sheet2!$A$2:$A$4,0),G8,I8,J8)/2,0), \\\"\\\")\"},\"values\":[\"LOSS\",\"Pathfinders\",\"Mandrakes\",8,20,\"Transmition\",2,\"Steal Inteligence\",1,3,\"Kill Op\",2],\"suppliedMap\":\"Volkus\",\"workbookSha256\":\"cff5f56e0d30e767772f1cce560587a8c2923da3052b67af657eabff0272f313\"}"
+      },
+      {
+        "seed_batch_id": "workbook-v1",
+        "source_row": 9,
+        "match_id": "workbook-v1-row-9",
+        "original_values": "{\"cells\":{\"A9\":\"=IF(D9=\\\"\\\",\\\"\\\",IF(D9>E9, \\\"WIN\\\", IF(D9=E9, \\\"DRAW\\\", \\\"LOSS\\\")))\",\"B9\":\"Pathfinders\",\"C9\":\"Incidiants\",\"D9\":\"=IF(B9<>\\\"\\\",G9+I9+J9+L9, \\\"\\\")\",\"E9\":9,\"F9\":\"Data\",\"G9\":2,\"H9\":\"Steal Inteligence\",\"I9\":5,\"J9\":5,\"K9\":\"Kill Op\",\"L9\":\"=IF(B9<>\\\"\\\",ROUNDUP(CHOOSE(MATCH(K9,Sheet2!$A$2:$A$4,0),G9,I9,J9)/2,0), \\\"\\\")\"},\"values\":[\"WIN\",\"Pathfinders\",\"Incidiants\",15,9,\"Data\",2,\"Steal Inteligence\",5,5,\"Kill Op\",3],\"suppliedMap\":\"Volkus\",\"workbookSha256\":\"cff5f56e0d30e767772f1cce560587a8c2923da3052b67af657eabff0272f313\"}"
+      },
+      {
+        "seed_batch_id": "workbook-v1",
+        "source_row": 10,
+        "match_id": "workbook-v1-row-10",
+        "original_values": "{\"cells\":{\"A10\":\"=IF(D10=\\\"\\\",\\\"\\\",IF(D10>E10, \\\"WIN\\\", IF(D10=E10, \\\"DRAW\\\", \\\"LOSS\\\")))\",\"B10\":\"Sanctifiers\",\"C10\":\"Plague Marines\",\"D10\":\"=IF(B10<>\\\"\\\",G10+I10+J10+L10, \\\"\\\")\",\"E10\":13,\"F10\":\"Download\",\"G10\":6,\"H10\":\"Banner\",\"I10\":4,\"J10\":2,\"K10\":\"Tac Op\",\"L10\":\"=IF(B10<>\\\"\\\",ROUNDUP(CHOOSE(MATCH(K10,Sheet2!$A$2:$A$4,0),G10,I10,J10)/2,0), \\\"\\\")\"},\"values\":[\"WIN\",\"Sanctifiers\",\"Plague Marines\",14,13,\"Download\",6,\"Banner\",4,2,\"Tac Op\",2],\"suppliedMap\":\"Tomb World\",\"workbookSha256\":\"cff5f56e0d30e767772f1cce560587a8c2923da3052b67af657eabff0272f313\"}"
+      },
+      {
+        "seed_batch_id": "workbook-v1",
+        "source_row": 11,
+        "match_id": "workbook-v1-row-11",
+        "original_values": "{\"cells\":{\"A11\":\"=IF(D11=\\\"\\\",\\\"\\\",IF(D11>E11, \\\"WIN\\\", IF(D11=E11, \\\"DRAW\\\", \\\"LOSS\\\")))\",\"B11\":\"Sanctifiers\",\"C11\":\"Exodites\",\"D11\":\"=IF(B11<>\\\"\\\",G11+I11+J11+L11, \\\"\\\")\",\"E11\":9,\"F11\":\"Transmition\",\"G11\":4,\"H11\":\"Mortyras\",\"I11\":6,\"J11\":4,\"K11\":\"Tac Op\",\"L11\":\"=IF(B11<>\\\"\\\",ROUNDUP(CHOOSE(MATCH(K11,Sheet2!$A$2:$A$4,0),G11,I11,J11)/2,0), \\\"\\\")\"},\"values\":[\"WIN\",\"Sanctifiers\",\"Exodites\",17,9,\"Transmition\",4,\"Mortyras\",6,4,\"Tac Op\",3],\"suppliedMap\":\"Tomb World\",\"workbookSha256\":\"cff5f56e0d30e767772f1cce560587a8c2923da3052b67af657eabff0272f313\"}"
+      },
+      {
+        "seed_batch_id": "workbook-v1",
+        "source_row": 12,
+        "match_id": "workbook-v1-row-12",
+        "original_values": "{\"cells\":{\"A12\":\"=IF(D12=\\\"\\\",\\\"\\\",IF(D12>E12, \\\"WIN\\\", IF(D12=E12, \\\"DRAW\\\", \\\"LOSS\\\")))\",\"B12\":\"XV26 Stealth BattleSuits\",\"C12\":\"Wyrmblade\",\"D12\":\"=IF(B12<>\\\"\\\",G12+I12+J12+L12, \\\"\\\")\",\"E12\":16,\"F12\":\"Loot\",\"G12\":2,\"H12\":\"Steal Inteligence\",\"I12\":5,\"J12\":3,\"K12\":\"Tac Op\",\"L12\":\"=IF(B12<>\\\"\\\",ROUNDUP(CHOOSE(MATCH(K12,Sheet2!$A$2:$A$4,0),G12,I12,J12)/2,0), \\\"\\\")\"},\"values\":[\"LOSS\",\"XV26 Stealth BattleSuits\",\"Wyrmblade\",13,16,\"Loot\",2,\"Steal Inteligence\",5,3,\"Tac Op\",3],\"suppliedMap\":\"Volkus\",\"workbookSha256\":\"cff5f56e0d30e767772f1cce560587a8c2923da3052b67af657eabff0272f313\"}"
+      }
+    ]
+  }
+}

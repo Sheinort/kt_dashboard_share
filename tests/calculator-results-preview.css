@@ -1,0 +1,12 @@
+body { min-width: 200px; }
+.calculator-results-preview { min-height: 100vh; padding: 16px; background: #080d11; color: #eef0f2; }
+.calculator-results-preview-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; margin: 0 auto 12px; font-size: 12px; }
+.calculator-results-preview-controls [role="group"] { display: flex; gap: 8px; }
+.calculator-results-preview-controls button,
+.calculator-results-preview-controls select { min-height: 30px; border: 1px solid #304754; border-radius: 3px; background: #0e171c; color: #d3d7da; padding: 5px 8px; font: inherit; }
+.calculator-results-preview-controls button[aria-pressed="true"] { border-color: #6687a3; background: #1a405b; color: #fff; }
+.calculator-results-preview-controls label { display: inline-flex; align-items: center; gap: 6px; }
+.calculator-results-preview-stage { display: grid; justify-items: center; gap: 12px; }
+.calculator-results-preview-pane { max-width: 100%; min-width: 0; overflow: hidden; border: 1px solid #20313a; background: #091116; container-type: inline-size; }
+.calculator-results-preview-pane > .calculator-results { margin: 0; }
+.calculator-results-preview-measurement { width: min(100%, 375px); min-height: 5.5em; margin: 0; border: 1px solid #20313a; background: #0b1318; color: #b8c4cc; padding: 8px; font: 11px/1.4 ui-monospace, SFMono-Regular, Consolas, monospace; white-space: pre-wrap; }

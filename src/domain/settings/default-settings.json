@@ -1,0 +1,19 @@
+{
+  "themeId": "dark",
+  "layoutMode": "desktop",
+  "rulePresentation": "list",
+  "stepperButtons": null,
+  "bindings": {
+    "common": {
+      "stepUpModifier": "ctrl",
+      "stepDownModifier": "alt"
+    },
+    "dashboard": {
+      "addMatch": "Ctrl+N",
+      "openCalculator": "Ctrl+R"
+    },
+    "calculator": {
+      "newTab": "Ctrl+N"
+    }
+  }
+}

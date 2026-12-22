@@ -1,0 +1,30 @@
+[package]
+name = "kill-team-match-history"
+version = "0.1.0"
+description = "Local Kill Team match history and analytics"
+edition = "2021"
+default-run = "kill-team-match-history"
+
+[lib]
+name = "kill_team_match_history_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[[bin]]
+name = "kill-team-calculator"
+path = "src/calculator.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+calculator-engine = { path = "../crates/calculator-engine" }
+tauri = { version = "2", features = [] }
+tauri-plugin-sql = { version = "2", features = ["sqlite"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tempfile = "3"
+notify = "8"
+
+[dev-dependencies]
+sqlx = { version = "0.8", default-features = false, features = ["sqlite", "runtime-tokio", "migrate"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

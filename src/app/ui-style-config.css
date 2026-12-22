@@ -1,0 +1,61 @@
+/* Edit visual roles here; component CSS owns layout and behaviour. */
+:root {
+  --ui-font-family: Inter, "Segoe UI", system-ui, sans-serif;
+
+
+
+
+
+
+
+
+
+
+
+  --ui-heading-calculator: 16px;
+  --ui-heading-dashboard: 20px;
+  --ui-font-control: 11px;
+  --ui-font-value: 12px;
+  --ui-font-secondary: 11px;
+  --ui-font-label: 10px;
+  --ui-font-result-label: 14px;
+  --ui-font-result-value: 15px;
+  --ui-weight-label: 700;
+  --ui-icon-size: 16px;
+  --ui-gap: 8px;
+  --ui-control-padding: 8px;
+  --ui-floating-edge: 12px;
+  --ui-floating-gap: 8px;
+  --ui-help-button-width: 70px;
+  --ui-floating-control-height: 34px;
+
+
+  --ui-scroll-width: 4px;
+
+
+  --calculator-primary-heading-size: var(--ui-heading-calculator);
+  --calculator-metric-label-size: 11px;
+  --calculator-metric-value-size: 14px;
+  --muted: var(--ui-text-secondary);
+  --row-rule: var(--ui-border);
+}
+
+.setting-tooltip {
+  position: fixed; z-index: 1000; width: max-content; max-width: min(320px, calc(100vw - 16px));
+  max-height: calc(100vh - 16px); overflow: auto;
+  padding: 9px 11px; border: 1px solid var(--ui-control-border);
+  background: var(--c38); color: var(--ui-text); font-size: 12px;
+  line-height: 1.45; box-shadow: 0 6px 20px var(--c163); pointer-events: none;
+}
+.setting-tooltip-probability { color: var(--c74); font-weight: 700; }
+.setting-tooltip p { margin: 0; }
+.setting-tooltip p + p { margin-top: 6px; color: var(--c57); }
+
+/* WebView2 uses the reserved 4px lane; Firefox exposes its native thin lane. */
+*::-webkit-scrollbar { width: var(--ui-scroll-width); height: var(--ui-scroll-width); }
+*::-webkit-scrollbar-track { background: var(--c0); }
+*::-webkit-scrollbar-thumb { background: var(--ui-scroll-thumb); border-radius: 2px; }
+*::-webkit-scrollbar-thumb:hover { background: var(--ui-scroll-hover); }
+@supports not selector(::-webkit-scrollbar) {
+  * { scrollbar-width: thin; scrollbar-color: var(--ui-scroll-thumb) var(--c0); }
+}

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080d11" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <link rel="manifest" href="/calculator.webmanifest" />
+    <link rel="apple-touch-icon" href="/icons/calculator-192.png" />
+    <title>Kill Team Calculator</title>
+    <link rel="stylesheet" href="/src/app/boot.css" />
+  </head>
+  <body>
+    <div id="root">
+      <main class="calculator-workspace calculator-boot-shell" aria-busy="true">
+        <div class="calculator-layout"><nav class="calculator-tabs" aria-hidden="true"></nav><section class="calculator-main"><section class="calculator-section-placeholder"><p class="eyebrow">Opening workspace…</p><h2>Calculator</h2></section></section></div>
+      </main>
+    </div>
+    <script type="module" src="/src/calculator-main.tsx"></script>
+  </body>
+</html>

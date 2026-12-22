@@ -1,0 +1,55 @@
+{
+  "name": "kill-team-match-history",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "npm run build:engine && vite",
+    "build:engine": "node scripts/build-calculator-engine.mjs",
+    "build": "npm run build:engine && npm run typecheck && vite build",
+    "build:pages": "node scripts/build-github-pages.mjs",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run test:data && npm run build:engine && cargo build --release --locked --manifest-path crates/calculator-engine/Cargo.toml && vitest run",
+    "test:engine-browser": "node scripts/performance/test-engine-browser.mjs",
+    "bench:engine": "node scripts/performance/bench-engine-suite.mjs",
+    "test:watch": "vitest",
+    "check": "npm test && npm run build",
+    "tauri": "tauri",
+    "desktop:dev": "npm run colors:sync && tauri dev",
+    "desktop:build": "npm run colors:sync && tauri build --no-bundle",
+    "desktop:build:calculator": "node scripts/build-calculator.mjs",
+    "colors:sync": "node scripts/sync-ui-colors.mjs",
+    "qa:install": "playwright install chromium",
+    "doctor": "node scripts/check-environment.ts",
+    "verify:project": "node scripts/verify-project.ts",
+    "verify:native": "node scripts/verify-native.mjs",
+    "test:data": "node --test scripts/restore-match-history.test.mjs",
+    "data:check": "node scripts/restore-match-history.mjs --verify-only"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "2.11.1",
+    "@tauri-apps/plugin-sql": "2.4.1",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "recharts": "3.10.1",
+    "zod": "4.6.2"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.11.4",
+    "@testing-library/jest-dom": "7.0.1",
+    "@testing-library/react": "16.3.3",
+    "@types/node": "24.13.4",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.1",
+    "jsdom": "30.0.1",
+    "playwright": "1.66.1",
+    "typescript": "7.0.2",
+    "vite": "8.3.0",
+    "vitest": "5.0.0"
+  }
+}
