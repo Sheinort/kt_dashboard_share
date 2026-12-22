@@ -17,6 +17,8 @@ Download the ready-built Windows x64 applications from [release v0.1.0](https://
 - [Dashboard and calculator](https://github.com/Sheinort/kt_dashboard_share/releases/download/v0.1.0/kill-team-match-history.exe)
 - [Standalone calculator](https://github.com/Sheinort/kt_dashboard_share/releases/download/v0.1.0/kill-team-calculator.exe)
 - [Executable SHA-256 checksums](https://github.com/Sheinort/kt_dashboard_share/releases/download/v0.1.0/SHA256SUMS.txt)
+- [Project MIT license](https://github.com/Sheinort/kt_dashboard_share/releases/download/v0.1.0/LICENSE.txt)
+- [Bootstrap icon license](https://github.com/Sheinort/kt_dashboard_share/releases/download/v0.1.0/Bootstrap-LICENSE.txt)
 
 Run the appropriate executable directly. Microsoft Edge WebView2 Runtime is required; Node.js, Rust, and .NET are not needed to run these builds. These are application executables, not installers, and the frontend assets are embedded.
 
@@ -70,3 +72,11 @@ npm run desktop:build:calculator
 These commands use `--no-bundle` and do not produce an installer. Building does not perform runtime smoke checks. Current limitations—including security advisories and unverified native/DPI behavior—are listed in [known issues](./docs/known-issues.md).
 
 The dashboard database is normally under `%APPDATA%\com.georg.killteam-match-history\kill-team.db`. Avoid changing its application identifier or database URL casually, as that can point the app at a different data location. The included sanitized match-history export and its safe restore procedure are documented in [data restoration](./docs/data-restoration.md).
+
+## License
+
+The project's original software and documentation are available under the [MIT License](./LICENSE). You may use, modify, redistribute, and sell that software provided the copyright and permission notice are retained. The software is provided **AS IS**, without warranty; no ongoing maintenance or support is promised.
+
+Third-party dependencies and assets retain their own applicable licenses and notices. In particular, the included [Bootstrap icon license](./src/assets/icons/bootstrap-LICENSE.txt) remains unchanged. Keep the project license and applicable third-party notices with redistributed copies.
+
+The software license grants only rights held by the project copyright holder. It does not grant rights to third-party game text, artwork, or trademarks, including Games Workshop and Kill Team marks. The included real match-history dataset is not covered by the software license, and the license does not grant privacy or publicity permissions concerning people recorded in that data.

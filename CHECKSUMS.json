@@ -269,6 +269,11 @@
       "sha256": "f1dc29e48b05a7f3f4f1419d5f2fa0f82a6186c713fa96e2badcec8da9e731ed"
     },
     {
+      "path": "LICENSE",
+      "bytes": 1065,
+      "sha256": "817d7698c3a594ef5b105554d1c555880f44fe99cfa9a4583494602d3656f953"
+    },
+    {
       "path": "package-lock.json",
       "bytes": 106225,
       "sha256": "bb1ded2a9c911a50cd51b4923d1cf83e22ea8df85301815c84788d9591124f8f"
@@ -295,8 +300,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5281,
-      "sha256": "12c27bd318b1e73a2828c1061d7a4b479c36201bc20539edf41699f92c9d5dde"
+      "bytes": 6516,
+      "sha256": "816c493bda6770a95dfc4db630d5a3e9dec966296599fed620859b7b73e58d04"
     },
     {
       "path": "rust-toolchain.toml",
